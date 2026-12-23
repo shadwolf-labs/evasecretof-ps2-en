@@ -1,5 +1,11 @@
 # Progress
 
+## 2026-12-22 - cleanup after v1.2 (user: "clean up unneeded files but leave the patched version")
+- Deleted: captures c1-c7 and f1-f9 (test screenshots), work/build, work/data, work/disc (rebuilt by
+  tools/extract.py + tools/build.py), the v1.0 and v1.1 patches (still on GitHub), __pycache__, temp files.
+- Kept: original iso, test_j.iso (= v1.2 disc), work/release (v1.2 patch + README.txt), script, captures/pcsx2
+  (sound ON, controller set up, both memory cards formatted with the user's save).
+
 ## 2026-12-22 - memory cards formatted; Japanese save messages found
 - Both memory cards of captures/pcsx2 formatted by the game itself (hidden run: Save -> Yes -> "Format?" Yes;
   card 2 via a temporary slot swap in PCSX2.ini, restored). Card 1 may hold a chapter-1 save in slot 00.
