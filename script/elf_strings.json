@@ -1,0 +1,191 @@
+{
+ "_about": "Memory card / save messages inside the program SLPM_665.69 (tools/elfpatch.py writes them in place; room = bytes available before the next string, NUL excluded).",
+ "strings": [
+  {
+   "addr": "0x246410",
+   "ja": "MEMORY CARD差込口１の\n\"PlayStation 2\"専用メモリーカード(8MB)を\nチェックしています。",
+   "en": "Checking the memory card (8MB)\n(for PlayStation 2) in MEMORY CARD slot 1...",
+   "room": 95
+  },
+  {
+   "addr": "0x246470",
+   "ja": "\"PlayStation 2\"専用メモリーカード(8MB)が\nMEMORY CARD差込口１に差されていません。\nなにかボタンを押してください。",
+   "en": "No memory card (8MB) (for PlayStation 2)\nis inserted in MEMORY CARD slot 1.\nPress any button.",
+   "room": 111
+  },
+  {
+   "addr": "0x2464e0",
+   "ja": "MEMORY CARD差込口１の\n\"PlayStation 2\"専用メモリーカード(8MB)は\nフォーマットされていません。\nフォーマットしますか？",
+   "en": "The memory card (8MB) (for PlayStation 2)\nin MEMORY CARD slot 1 is not formatted.\nFormat it?",
+   "room": 127
+  },
+  {
+   "addr": "0x246560",
+   "ja": "フォーマットしています。\n\"PlayStation 2\"専用メモリーカード(8MB)を\n抜かないでください。\nまた、電源を切ったり、リセットを\n行わないでください。",
+   "en": "Formatting. Do not remove the memory\ncard (8MB) (for PlayStation 2), switch\noff the power or press RESET.",
+   "room": 143
+  },
+  {
+   "addr": "0x2465f0",
+   "ja": "フォーマットに失敗しました。\nセーブを中止しますか？",
+   "en": "Formatting failed.\nStop saving?",
+   "room": 63
+  },
+  {
+   "addr": "0x246630",
+   "ja": "\"PlayStation 2\"専用メモリーカード(8MB)が\nMEMORY CARD差込口１に差されていません。\nこのゲームのデータをセーブするには\n150KB以上の空き容量が必要です。\nこのままゲームを続けますか？",
+   "en": "No memory card (8MB) (for PlayStation 2)\nis inserted in MEMORY CARD slot 1.\nSaving this game needs at least\n150KB of free space.\nContinue the game anyway?",
+   "room": 191
+  },
+  {
+   "addr": "0x2466f0",
+   "ja": "MEMORY CARD差込口1の\n\"PlayStation 2\"専用メモリーカード(8MB)は\n空き容量が足りません。\nこのゲームのデータをセーブするには、\n150KB以上の空き容量が必要です。\nこのままゲームを続けますか？",
+   "en": "The memory card (8MB) (for PlayStation 2)\nin MEMORY CARD slot 1 does not have\nenough free space. Saving this game\nneeds at least 150KB of free space.\nContinue the game anyway?",
+   "room": 191
+  },
+  {
+   "addr": "0x2467b0",
+   "ja": "MEMORY CARD差込口1の\n\"PlayStation 2\"専用メモリーカード(8MB)は\nセーブデータが破損している可能性があり\nます。\nこのままゲームを続けますか？",
+   "en": "The save data on the memory card (8MB)\n(for PlayStation 2) in MEMORY CARD slot 1\nmay be damaged.\nContinue the game anyway?",
+   "room": 143
+  },
+  {
+   "addr": "0x246840",
+   "ja": "セーブデータが破損しています\nこのままゲームを続けますか？",
+   "en": "The save data is damaged.\nContinue the game anyway?",
+   "room": 63
+  },
+  {
+   "addr": "0x246880",
+   "ja": "MEMORY CARD差込口1の\n\"PlayStation 2\"専用メモリーカード(8MB)は\nセーブデータが破損している可能性があり\nます。\nロードを中止しますか？",
+   "en": "The save data on the memory card (8MB)\n(for PlayStation 2) in MEMORY CARD slot 1\nmay be damaged.\nStop loading?",
+   "room": 143
+  },
+  {
+   "addr": "0x246910",
+   "ja": "セーブデータをロードしますか？",
+   "en": "Load this save data?",
+   "room": 31
+  },
+  {
+   "addr": "0x246930",
+   "ja": "ロードしています。\n\"PlayStation 2\"専用メモリーカード(8MB)を\n抜かないでください。\nまた、電源を切ったり、リセットを\n行わないでください。",
+   "en": "Loading. Do not remove the memory\ncard (8MB) (for PlayStation 2), switch\noff the power or press RESET.",
+   "room": 143
+  },
+  {
+   "addr": "0x2469c0",
+   "ja": "MEMORY CARD差込口1の\n\"PlayStation 2\"専用メモリーカード(8MB)は\nセーブデータが破損している可能性があり\nます。\nセーブを続けますか？",
+   "en": "The save data on the memory card (8MB)\n(for PlayStation 2) in MEMORY CARD slot 1\nmay be damaged.\nContinue saving?",
+   "room": 143
+  },
+  {
+   "addr": "0x246a50",
+   "ja": "MEMORY CARD差込口1の\n\"PlayStation 2\"専用メモリーカード(8MB)は\n空き容量が足りません。\nこのゲームのデータをセーブするには、\n150KB以上の空き容量が必要です。\nセーブを中止しますか？",
+   "en": "The memory card (8MB) (for PlayStation 2)\nin MEMORY CARD slot 1 does not have\nenough free space. Saving this game\nneeds at least 150KB of free space.\nStop saving?",
+   "room": 191
+  },
+  {
+   "addr": "0x246b10",
+   "ja": "セーブしますか？",
+   "en": "Save?",
+   "room": 31
+  },
+  {
+   "addr": "0x246b30",
+   "ja": "セーブデータを上書きしますか？",
+   "en": "Overwrite this save data?",
+   "room": 31
+  },
+  {
+   "addr": "0x246b50",
+   "ja": "セーブしています。\n\"PlayStation 2\"専用メモリーカード(8MB)を\n抜かないでください。\nまた、電源を切ったり、リセットを\n行わないでください。",
+   "en": "Saving. Do not remove the memory\ncard (8MB) (for PlayStation 2), switch\noff the power or press RESET.",
+   "room": 143
+  },
+  {
+   "addr": "0x246be0",
+   "ja": "セーブに失敗しました。\nセーブを中止しますか？",
+   "en": "Saving failed.\nStop saving?",
+   "room": 47
+  },
+  {
+   "addr": "0x246c10",
+   "ja": "\"PlayStation 2\"専用メモリーカード(8MB)が\nMEMORY CARD差込口１に差されていません。\nセーブを中止しますか？",
+   "en": "No memory card (8MB) (for PlayStation 2)\nis inserted in MEMORY CARD slot 1.\nStop saving?",
+   "room": 111
+  },
+  {
+   "addr": "0x246c80",
+   "ja": "\"PlayStation 2\"専用メモリーカード(8MB)が\nMEMORY CARD差込口１に差されていません。\nロードを中止しますか？",
+   "en": "No memory card (8MB) (for PlayStation 2)\nis inserted in MEMORY CARD slot 1.\nStop loading?",
+   "room": 111
+  },
+  {
+   "addr": "0x246cf0",
+   "ja": "MEMORY CARD差込口1の\n\"PlayStation 2\"専用メモリーカード(8MB)に\nセーブデータが存在していません。\nロードを中止しますか？",
+   "en": "There is no save data on the memory\ncard (8MB) (for PlayStation 2) in\nMEMORY CARD slot 1.\nStop loading?",
+   "room": 127
+  },
+  {
+   "addr": "0x246d70",
+   "ja": "システムデータのセーブを中止しますか？",
+   "en": "Stop saving the system data?",
+   "room": 47
+  },
+  {
+   "addr": "0x246da0",
+   "ja": "セーブに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？",
+   "en": "Saving failed.\nStop saving the system data\nand return to the title screen?",
+   "room": 79
+  },
+  {
+   "addr": "0x246df0",
+   "ja": "\"PlayStation 2\"専用メモリーカード(8MB)が\nMEMORY CARD差込口１に差されていません。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？",
+   "en": "No memory card (8MB) (for PlayStation 2)\nis inserted in MEMORY CARD slot 1.\nStop saving the system data\nand return to the title screen?",
+   "room": 143
+  },
+  {
+   "addr": "0x246e80",
+   "ja": "MEMORY CARD差込口1の\n\"PlayStation 2\"専用メモリーカード(8MB)は\n空き容量が足りません。\nこのゲームのデータをセーブするには、\n150KB以上の空き容量が必要です。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？",
+   "en": "The memory card (8MB) (for PlayStation 2)\nin MEMORY CARD slot 1 does not have\nenough free space. Saving this game\nneeds at least 150KB of free space.\nStop saving the system data\nand return to the title screen?",
+   "room": 223
+  },
+  {
+   "addr": "0x246f60",
+   "ja": "フォーマットに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？",
+   "en": "Formatting failed.\nStop saving the system data\nand return to the title screen?",
+   "room": 95
+  },
+  {
+   "addr": "0x246fc0",
+   "ja": "MEMORY CARD差込口1の\n\"PlayStation 2\"専用メモリーカード(8MB)は、\nフォーマットされていません。\nロードを中止しますか？",
+   "en": "The memory card (8MB) (for PlayStation 2)\nin MEMORY CARD slot 1 is not formatted.\nStop loading?",
+   "room": 127
+  },
+  {
+   "addr": "0x247040",
+   "ja": "システムデータをセーブしないと\nエクストラデータ等が反映されません。\n宜しいですか？",
+   "en": "Without saving the system data,\nthe Extra content will not be updated.\nIs that all right?",
+   "room": 111
+  },
+  {
+   "addr": "0x247d20",
+   "ja": "タイトルへ戻りますか？",
+   "en": "Return to the title?",
+   "room": 31
+  },
+  {
+   "addr": "0x247d40",
+   "ja": "システムデータをセーブしますか？",
+   "en": "Save the system data?",
+   "room": 47
+  },
+  {
+   "addr": "0x247d70",
+   "ja": "システムデータをセーブしないと\nエクストラデータ等が反映されません。\n　　　セーブしますか？",
+   "en": "Without saving the system data,\nthe Extra content will not be updated.\nSave it?",
+   "room": 95
+  }
+ ]
+}

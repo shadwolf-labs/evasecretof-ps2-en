@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Copy the few original files the build reads out of the Redump image (read only):
-work/disc/SLPM_665.69 + SYSTEM.CNF (disc files) and work/data/SOE.G2 + FONT.PF (inside DATA.BIN).
+work/disc/SLPM_665.69 + SYSTEM.CNF (disc files) and work/data/SOE.G2, SOE.G2M + FONT.PF (inside DATA.BIN).
 
   python -X utf8 -I tools/extract.py
 """
@@ -31,7 +31,7 @@ def main():
         print(out, size)
     c = cvm.Cvm(ORIGINAL)
     files = c.files()
-    for n in ("SOE.G2", "FONT.PF"):
+    for n in ("SOE.G2", "SOE.G2M", "FONT.PF"):
         d = c.get(c.find(n, files), files)
         out = local_path(n)
         os.makedirs(os.path.dirname(out), exist_ok=True)

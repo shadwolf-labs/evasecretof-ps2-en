@@ -1,5 +1,20 @@
 # Progress
 
+## 2026-12-22 - memory cards formatted; Japanese save messages found
+- Both memory cards of captures/pcsx2 formatted by the game itself (hidden run: Save -> Yes -> "Format?" Yes;
+  card 2 via a temporary slot swap in PCSX2.ini, restored). Card 1 may hold a chapter-1 save in slot 00.
+- The half-second flash at boot was most likely PCSX2's "Controller SDL-0 connected" message: this PCSX2
+  uses OsdMessagesPos (OsdShowMessages is ignored) -> set OsdMessagesPos = 0; not seen in later captures.
+- Found: the save / load / memory card messages are Japanese, inside the program (31 strings). English written
+  (script/elf_strings.json, all fit), elfpatch.strings applies them. Seen in game: Save?, Overwrite this save
+  data?, Saving... (captures/f6).
+- Save-slot titles ("第壱話　黒い帰還") were Japanese too: 36 strings in SOE.G2M (NOTES.md was wrong that it
+  holds only variable names). tools/g2mtext.py + script/save_titles.json ("Episode 1: Black Return", wording
+  of the title cards); build step "savetitles"; extract.py now also copies SOE.G2M. Longest (41 letters) fits
+  before CANCEL (captures/f8); full build shows "Episode 1: Black Return" (captures/f9). Saves made before
+  keep their Japanese title (stored in the save).
+- Full rebuild = test_j.iso; launched for the user (sound on). Next: user's test, then v1.2 (ask first).
+
 ## 2026-12-22 - v1.0 bug found by the user, v1.1 prepared
 - User: pressing START to skip the first movie froze the game (still picture, no sound). Reproduced on the
   hidden desktop; the original disc skips to "Episode 1"; the English disc with and without the movie-subtitle
@@ -7,8 +22,10 @@
   (NOTES.md). Fixed in tools/g2.py (ADDRS); all 22 skip targets now land on the same labels as in the original;
   START in the prologue now goes to "Episode 1 / Black Return" and chapter 1 (captures/c7), no crash.
 - work/release: Secret.of.Evangelion.English.v1.1.xdelta (checked by applying it); README.md -> 1.1.
-- Waiting for the user's OK to publish v1.1 on GitHub. Temporary copy D:\soe_release_backup.iso (old v1.0
-  disc, made for the bug hunt) could not be deleted by Claude (safety check): the user may delete it.
+- Published v1.1 (user OK): pushed, release v1.1 = Latest, uploaded patch checked (SHA-256). Temp copy D:\soe_release_backup.iso (old v1.0
+  disc, made for the bug hunt) deleted at the user's request. Fixed disc launched for the user to test.
+- captures/pcsx2 sound turned ON for the user's play (inis/PCSX2.ini OutputMuted = false; it was muted for the
+  hidden test runs). Set it back to true before running automatic tests again.
 
 ## 2026-12-22 - v1.0 RELEASED
 - The user played the test disc, gave the repo address and said "release as v1.0".

@@ -38,7 +38,7 @@ def steps(skip):
     ddir, odir = os.path.join(BUILD, "data"), os.path.join(BUILD, "disc")
     os.makedirs(ddir, exist_ok=True)
     os.makedirs(odir, exist_ok=True)
-    for name, mod, func in (("text", "g2text", "build"), ("elf", "elfpatch", "build"),
+    for name, mod, func in (("text", "g2text", "build"), ("savetitles", "g2mtext", "build"), ("elf", "elfpatch", "build"),
                             ("pics", "picedit", "build"), ("movies", "moviecap", "build")):
         # movies: NOT built by default (user 2026-12-22: no movie footage in the patch); SOE_MOVIES=1 builds them.
         # SOE_SKIP keeps a step's last outputs (as before); turned-off movies are removed (original movies).

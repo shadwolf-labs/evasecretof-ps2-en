@@ -12,6 +12,8 @@ Patches (WORDS: address -> (original, new, why)):
 - 0x14C9E8 font pitch: the text font object (FUN_0014c8a0) sets the letter pitch (libpfont, extra units
   between letters) to 2.0 (lui v0,0x4000 -> mtc1 f12 -> FUN_0014bb40). English letters looked spaced out
   with 2.0; PITCH_ENGLISH below.
+- Memory card / save messages (the only player-visible Japanese in the program): script/elf_strings.json,
+  written in place by strings().
 - Movie subtitles (tools/movsubs.py): a second program segment at 0x28A100 (code + cues), two hooks, and the
   heap start moved above it (crt0 SetupHeap a0 at 0x1001D0/0x1001D8, sbrk's first break at 0x200B14).
   SOE_NOSUBS=1 leaves them out.
@@ -87,9 +89,29 @@ def patch(data):
         if cur != old:
             raise SystemExit(f"elfpatch: {a:#x} holds {cur:#010x}, expected {old:#010x} ({why})")
         struct.pack_into("<I", b, o, new)
+    strings(b)
     if seg:
         b = add_segment(b, seg)
     return bytes(b)
+
+
+def strings(b):
+    """Memory card / save messages (script/elf_strings.json): English written in place of the Japanese
+    (checked first), the rest of the old string zeroed; must fit before the next string."""
+    import json
+    d = json.load(open(os.path.join(ROOT, "script", "elf_strings.json"), encoding="utf-8"))
+    for e in d["strings"]:
+        o = int(e["addr"], 16) - BASE + FOFF
+        ja = e["ja"].encode("cp932")
+        if bytes(b[o:o + len(ja) + 1]) != ja + b"\0":
+            raise SystemExit(f"elfpatch: {e['addr']} does not hold the expected Japanese string")
+        z = o + len(ja)
+        while z < len(b) and b[z] == 0:
+            z += 1
+        en = e["en"].encode("ascii")
+        if len(en) > z - o - 1:
+            raise SystemExit(f"elfpatch: {e['addr']} English too long ({len(en)} > {z - o - 1})")
+        b[o:z] = en + bytes(z - o - len(en))
 
 
 def build(ddir=None, odir=None):

@@ -50,7 +50,9 @@ First survey 2026-12-20 (from the Claude app, scripts in tools/survey/). Claude 
 - Text: 10,717 messages = 9,465 distinct texts (after joining keyword chains) + 71 Japanese strings (choices,
   debug/chapter-select menus), 205,590 Japanese characters. Up to 3 rows per box (rarely 4-5), rows mostly <= 18
   characters. No speaker names in the text: the face picture shows who talks (names are drawn in the face art).
-- SOE.G2M ("G2MM0460") = the script's variable names ($chapter, $flag ...); not changed.
+- SOE.G2M ("G2MM0460") = the script's variables ($chapter, $flag ...) with their values: length-prefixed
+  scrambled strings one after another (no offsets into them). Holds the 36 save-slot titles ("第壱話　黒い帰還",
+  0x9464-0xa059, shown on the save/load screen and stored in each save): English via tools/g2mtext.py.
 - The game does not wrap text. Our build wraps (tools/textfit.py, 520 units/row, 3 rows) and splits long
   messages into extra boxes (inserts 21/06/call 4357/21/06/01; tested in game: works, captures/t4).
 - A bigger SOE.G2 (1.74 MB vs 1.62 MB) loads and runs (captures/t4).
@@ -73,7 +75,10 @@ First survey 2026-12-20 (from the Claude app, scripts in tools/survey/). Claude 
 - Faces gd\face\FCnn.SPD (160x160) and TFCnn.SPD (phone/monitor version): names in English in the art
   (FC00 Shinji ... FC21 Kyoya; list in docs/GLOSSARY.md).
 - Interface text (map place names, tutorial captions, menus) and the intro title cards are pictures: the
-  program has no Japanese.
+  program has no Japanese for these. (Correction 2026-12-22: the program DOES hold the memory card / save
+  messages, 31 Shift-JIS strings at 0x246410-0x247dc0 ("Save?", "Format it?", ...), shown in the orange
+  dialog; now English via script/elf_strings.json + elfpatch.strings. The other Japanese in the program is
+  script-engine error text for developers and a kana table, never shown in play.)
 
 ## Emulator
 - Private PCSX2 in captures/pcsx2 (copied from the Ayanami project's, PINE 28146, hidden desktop
