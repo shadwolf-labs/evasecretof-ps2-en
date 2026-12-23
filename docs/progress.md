@@ -1,5 +1,20 @@
 # Progress
 
+## 2026-12-22 - v1.0 RELEASED
+- The user played the test disc, gave the repo address and said "release as v1.0".
+- Release: tools/release.py (+ vcdiff.py, from Oh My Goddess) -> Secret.of.Evangelion.English.v1.0.xdelta
+  (28,566,095 bytes, SHA-256 286e8cc2...) + README.txt; the patch was checked by applying it to the Redump image.
+  Patched image: 1,835,171,840 bytes, CRC32 705CBA1D, MD5 190da550ab5b11ba548d2edd57baa0ac.
+- Clean-build check: work/ set aside, tools/extract.py (new: the 4 original files the build reads) + a full
+  build gave the same disc, byte for byte (MD5 above).
+- Pushed to https://github.com/shadwolf-labs/evasecretof-ps2-en (main) and published release v1.0 with the
+  patch + README.txt; the downloaded assets match (SHA-256). README.md with 12 screenshots (screenshots/).
+- Paths naming the user's Windows folder were made relative before the commit.
+- Cleaned up (user's request): work/ except work/release, captures/ except the PCSX2 copy (controller set up
+  for the user: SDL on, pad bindings next to the keyboard ones), out/, review/. Kept: the original image,
+  test_j.iso (= the released disc), work/release, script/ (incl. the xlsx).
+- Next: nothing pending. Possible later: in-scene check of a story movie, real-PS2 reports from players.
+
 ## 2026-12-22 (unattended) - movie subtitles without changing the movies
 - Finished: the game program now draws the movie English itself (tools/movsubs.py, hooks in elfpatch.py):
   caption cards, boxed captions, ending credits and spoken-line subtitles, timed by the movie's own frame
