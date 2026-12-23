@@ -13,7 +13,9 @@
   of the title cards); build step "savetitles"; extract.py now also copies SOE.G2M. Longest (41 letters) fits
   before CANCEL (captures/f8); full build shows "Episode 1: Black Return" (captures/f9). Saves made before
   keep their Japanese title (stored in the save).
-- Full rebuild = test_j.iso; launched for the user (sound on). Next: user's test, then v1.2 (ask first).
+- Full rebuild = test_j.iso; launched for the user (sound on).
+- v1.2 RELEASED (user: "release latest"): commit 71c7fca pushed, release v1.2 = Latest with the patch
+  (CRC32 of patched image E9EC8B4E) + README.txt; uploads checked by SHA-256. v1.0 and v1.1 still listed.
 
 ## 2026-12-22 - v1.0 bug found by the user, v1.1 prepared
 - User: pressing START to skip the first movie froze the game (still picture, no sound). Reproduced on the
