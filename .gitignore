@@ -1,0 +1,23 @@
+# Game data and anything extracted from it: never in git
+*.iso
+*.ISO
+*.bin
+*.BIN
+*.cue
+*.xdelta
+*.sfd
+*.SFD
+*.wav
+*.mp4
+work/
+work_old/
+captures/
+out/
+review/
+test_*/
+release/
+script/*.xlsx
+# Python / misc
+__pycache__/
+*.pyc
+*_files/

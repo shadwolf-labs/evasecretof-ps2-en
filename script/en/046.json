@@ -1,0 +1,14 @@
+{
+"_notes": "Debug chapter select (Hitomi route), save data version error, save/load menu Quit.",
+"C0062": "Hitomi 1-2 Chapter 02-",
+"C0063": "Hitomi 1-3 Chapter 03-",
+"C0064": "Hitomi 1-4 Chapter 04-",
+"C0065": "Hitomi 2-1 Chapter 05-",
+"C0066": "Hitomi 2-2 Chapter 06-",
+"C0067": "Hitomi 2-3 Chapter 07-",
+"C0068": "Hitomi 2-4 Chapter 08-",
+"C0069": "Hitomi 3-1 Chapter 09-",
+"C0070": "Hitomi 3-2 Chapter 10-",
+"M09465": "This save data is from a different version and cannot be loaded.",
+"C0071": "\nQuit"
+}

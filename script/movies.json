@@ -1,0 +1,1243 @@
+{
+ "_notes": "English for the caption cards in the story movies, one per caption found by tools/moviecap.py scan (work/movies/caps/NAME.jpg), in order; null = leave as is. Times are real seconds (the tool reads each movie's own picture rate).",
+ "00": {
+  "caps": [
+   "Matsushiro Second Test Site",
+   "The Thirteenth Angel",
+   "Attacks",
+   "Unit-00 and Unit-02\nSilenced",
+   "So someone IS\nin there...",
+   "Refusal to Fight",
+   "Sync Fully Cut",
+   "Dummy Plug",
+   "System Released",
+   "Father, stop it!",
+   "Unit-03 Pilot\nConfirmed Alive",
+   null,
+   "Defying His Father",
+   "I'm disappointed in you.",
+   "Third Child Erased"
+  ],
+  "boxes": [
+   [
+    35.86,
+    36.12,
+    [
+     90,
+     178,
+     546,
+     304
+    ],
+    "Stop it!"
+   ],
+   [
+    38.62,
+    38.89,
+    [
+     72,
+     62,
+     566,
+     398
+    ],
+    "Father, stop it!"
+   ]
+  ]
+ },
+ "INS001": {
+  "caps": [],
+  "subs": [
+   [
+    1.5,
+    3.4,
+    "Toji Suzuhara, reporting."
+   ],
+   [
+    5.45,
+    7.4,
+    "So you're Toji Suzuhara."
+   ]
+  ],
+  "_asr": "large-v2/large-v3/kotoba agree: 鈴原トウジ、入ります / 鈴原トウジ君ね"
+ },
+ "INS003": {
+  "caps": [],
+  "subs": [
+   [
+    0.9,
+    5.0,
+    "T-minus 30 to the activation test."
+   ],
+   [
+    5.4,
+    7.3,
+    "No problems."
+   ],
+   [
+    7.6,
+    9.4,
+    "Linear motor system, normal."
+   ],
+   [
+    9.6,
+    11.5,
+    "All sections, start the cooling systems."
+   ],
+   [
+    11.9,
+    14.0,
+    "Pressure locks, begin the fixing procedure."
+   ],
+   [
+    14.1,
+    14.6,
+    "Roger."
+   ],
+   [
+    14.7,
+    15.9,
+    "Team B, begin work."
+   ]
+  ],
+  "_asr": "large-v2 + large-v3 + kotoba consensus; lines 2 and 4 are partly unclear (注意点/放射線 ..., 冷却システム)",
+  "boxes": [
+   [
+    5.22,
+    7.15,
+    [
+     72,
+     298,
+     598,
+     386
+    ],
+    "Matsushiro Second Test Site"
+   ],
+   [
+    7.46,
+    9.48,
+    [
+     56,
+     298,
+     614,
+     386
+    ],
+    "Temporary Underground Cage (Unmanned)"
+   ],
+   [
+    9.52,
+    11.66,
+    [
+     120,
+     310,
+     518,
+     396
+    ],
+    "Surface Facility"
+   ],
+   [
+    12.86,
+    15.52,
+    [
+     36,
+     266,
+     598,
+     400
+    ],
+    "Eva Unit-03 Activation Test\nCentral Control Point\n"
+   ]
+  ]
+ },
+ "01": {
+  "caps": [
+   "The Fourteenth Angel",
+   "Zeruel Attacks",
+   "Sortie",
+   "Refusal",
+   "Intrusion",
+   "Unit-02 Wrecked",
+   "N2 Bomb",
+   "Unit-00 Silenced",
+   "Shinji...",
+   "There's something\nonly you can do.",
+   "Think for yourself.\nDecide for yourself.",
+   "what it is you should do..."
+  ]
+ },
+ "01A": {
+  "caps": [
+   "The Fourteenth Angel",
+   "Zeruel Attacks",
+   "Refusal",
+   "Interception",
+   "Unit-02 Wrecked",
+   "Unit-00 Silenced",
+   "Unit-01 Activated",
+   "Operational Limit",
+   "Reactivation",
+   "Sync Ratio\n400%",
+   "Awakening",
+   "Unit-01 Restrained",
+   "Shinji Ikari",
+   "Ego Border\nLost"
+  ]
+ },
+ "01B": {
+  "caps": [
+   "The Fourteenth Angel",
+   "Zeruel Attacks",
+   "Refusal",
+   "Interception",
+   "Unit-02 Wrecked",
+   "Unit-00 Silenced",
+   "Unit-01 Activated",
+   "Operational Limit",
+   "Reactivation",
+   "Sync Ratio\n400%",
+   "Awakening"
+  ]
+ },
+ "03": {
+  "caps": [
+   "Salvage Begins",
+   "One Who\nNever Returned",
+   "What do you wish for?",
+   "Aching Heart"
+  ]
+ },
+ "05": {
+  "caps": [
+   "In Satellite Orbit",
+   "The Fifteenth Angel",
+   "Interception",
+   "Psychological Attack",
+   "Mental Contamination",
+   "Erosion",
+   "Go to Dogma. Use the Lance.",
+   "The Lance of Longinus...?",
+   "The only way to hit the stratosphere.",
+   "Before SEELE makes its move,",
+   "it must all be finished.",
+   "Angel... Annihilated"
+  ]
+ },
+ "06": {
+  "caps": [
+   "The Sixteenth Angel",
+   "Attacks",
+   "First Contact",
+   "Unit-00 Infiltrated",
+   "Unit-02\nCannot Activate",
+   "Is this my heart?",
+   "I want to become one with Ikari.",
+   "No...",
+   "Critical Point\nExceeded",
+   "Angel Annihilated"
+  ],
+  "boxes": [
+   [
+    21.95,
+    22.63,
+    [
+     62,
+     98,
+     578,
+     358
+    ],
+    "Unit-01\nFreeze Lifted"
+   ]
+  ]
+ },
+ "06A": {
+  "caps": [
+   "The Sixteenth Angel",
+   "Attacks",
+   "First Contact",
+   "Unit-00 Infiltrated",
+   "Unit-02\nCannot Activate",
+   "Is this my heart?",
+   "I want to become one with Ikari.",
+   "No...",
+   "Critical Point\nExceeded",
+   "Angel Annihilated",
+   "Unit-00\nEntry Plug",
+   "Recovered",
+   "Rei Ayanami\nFate Unknown"
+  ],
+  "boxes": [
+   [
+    21.95,
+    22.63,
+    [
+     62,
+     98,
+     578,
+     358
+    ],
+    "Unit-01\nFreeze Lifted"
+   ]
+  ]
+ },
+ "07": {
+  "caps": [
+   "Central Dogma",
+   null,
+   "Rei Ayanami's\nRoom --",
+   "Where Rei Ayanami\nwas born\nand raised",
+   "Discarded Evangelions",
+   "The Vanished Mother",
+   null,
+   "Dummy Plant",
+   "Dummy Plug",
+   "The Truth Behind It",
+   "Rei... Ayanami...",
+   "Man found God.",
+   "But God vanished.",
+   "Man tried to revive God himself.",
+   "Adam",
+   "From Adam, they built\na godlike human.",
+   "Evangelion",
+   "Soul -- Salvage",
+   "Destruction -- The Inhuman",
+   "Kaworu Nagisa",
+   "The Fifth Child"
+  ]
+ },
+ "07A": {
+  "caps": [
+   "Central Dogma",
+   null,
+   "Rei Ayanami's\nRoom --",
+   "Where Rei Ayanami\nwas born\nand raised",
+   "Discarded Evangelions",
+   "The Vanished Mother",
+   null,
+   "Dummy Plant",
+   "Dummy Plug",
+   "The Truth Behind It",
+   "Rei... Ayanami...",
+   "Man found God.",
+   "But God vanished.",
+   "Man tried to revive God himself.",
+   "Adam",
+   "From Adam, they built\na godlike human.",
+   "Evangelion",
+   "Soul -- Salvage",
+   "Destruction -- The Inhuman"
+  ]
+ },
+ "08": {
+  "caps": [
+   "Second Child",
+   "Asuka Langley\nSoryu",
+   "Sync Ratio\n-- 0",
+   "Second Child\nTaken into Protection",
+   "Kaworu Nagisa",
+   "The Fifth Child"
+  ]
+ },
+ "09": {
+  "caps": [
+   "Evangelion\nUnit-02 Activated",
+   "Betrayal of Trust",
+   "I've been waiting,\nShinji.",
+   "You betrayed me.",
+   "You betrayed my feelings!",
+   "Angel",
+   "Wall of\nthe Heart",
+   "A Third Power",
+   "The Angel Arrives",
+   "Must those born of Adam\nreturn to Adam?",
+   "Even if it destroys\nmankind...",
+   "This is...",
+   "Lilith",
+   "Angel... Annihilated"
+  ]
+ },
+ "10": {
+  "caps": [
+   "Loss --",
+   "Shinji Ikari",
+   "Losing Everything",
+   "Crying for Help",
+   "Fear",
+   "Rest",
+   "Silence --"
+  ]
+ },
+ "11": {
+  "caps": [
+   "Intrusion",
+   "Special Agency NERV\nIsolated --",
+   "SEELE",
+   "Final Ultimatum",
+   "MAGI\nHacking Repelled",
+   "NERV Headquarters",
+   "Direct Occupation\nOrdered",
+   "All Hands"
+  ],
+  "boxes": [
+   [
+    32.48,
+    33.38,
+    [
+     68,
+     110,
+     578,
+     370
+    ],
+    "Level-One\nBattle Stations"
+   ]
+  ]
+ },
+ "EVA_OP": {
+  "caps": [
+   "The Year 2000\nAntarctica",
+   "The Year 2000\nAntarctica",
+   "15 Years Later",
+   "Anti-Angel Fortress City",
+   "Tokyo-3",
+   "The Angels\nAttack",
+   "Completely Silenced",
+   "Humanoid Decisive Weapon",
+   "Evangelion",
+   "The Scientist\nObsessed with Yui",
+   "Their Own\nInstrumentality Projects",
+   "Information Manipulation",
+   "NERV Intelligence\nDivision"
+  ],
+  "boxes": [
+   [
+    24.625,
+    25.145,
+    [
+     124,
+     86,
+     522,
+     366
+    ],
+    "Sortie"
+   ],
+   [
+    49.279,
+    49.81,
+    [
+     64,
+     56,
+     578,
+     394
+    ],
+    "The Vanished\nUnit-04"
+   ],
+   [
+    50.53,
+    50.811,
+    [
+     170,
+     116,
+     474,
+     334
+    ],
+    "Conspiracy"
+   ],
+   [
+    56.787,
+    57.317,
+    [
+     86,
+     94,
+     554,
+     354
+    ],
+    "Intrusion"
+   ],
+   [
+    66.046,
+    66.827,
+    [
+     80,
+     154,
+     566,
+     292
+    ],
+    "Dummy System"
+   ]
+  ],
+  "_note": "not translated on purpose: the rapid newspaper/magazine headline montage at ~83-86.3 s (each clipping ~0.25 s, rotating, black on white) -- footage-style, like the TV series"
+ },
+ "INS000": {
+  "caps": [
+   null
+  ]
+ },
+ "INS007": {
+  "caps": [
+   null,
+   null
+  ]
+ },
+ "INS008": {
+  "caps": [
+   "Type-D\nDanann Barrier"
+  ],
+  "boxes": [
+   [
+    9.73,
+    11.52,
+    [
+     18,
+     130,
+     622,
+     318
+    ],
+    "JSSDF Direct Occupation\nApproved"
+   ]
+  ]
+ },
+ "STH031": {
+  "caps": [
+   "The Fourteenth Angel",
+   "Zeruel Attacks",
+   "Refusal",
+   "Interception",
+   "Unit-02 Wrecked",
+   "Unit-00 Silenced",
+   "Unit-01 Activated",
+   "Operational Limit",
+   "Reactivation",
+   "Sync Ratio\n400%",
+   "Awakening"
+  ]
+ },
+ "STH072": {
+  "caps": [
+   "Central Dogma",
+   "Rei Ayanami's\nRoom",
+   "Where Rei Ayanami\nwas born\nand raised",
+   "Discarded Evangelions",
+   "Where Mother\nVanished",
+   null,
+   "Dummy Plug",
+   "The Truth Behind It",
+   "Rei... Ayanami...",
+   "Man found God.",
+   "But God vanished.",
+   "Man tried to revive God himself.",
+   "Adam",
+   "From Adam, they built\na godlike human.",
+   "Evangelion",
+   "Destruction -- The Inhuman"
+  ]
+ },
+ "STH091": {
+  "caps": [
+   "Second Child",
+   "Asuka Langley\nSoryu",
+   "Sync Ratio\n-- 0",
+   "Second Child\nTaken into Protection",
+   "Kaworu Nagisa",
+   "The Fifth Child"
+  ]
+ },
+ "STH092": {
+  "caps": [
+   "The Seventeenth Angel",
+   "Betrayal of Trust",
+   "I've been waiting,\nShinji.",
+   "You betrayed me.",
+   "You betrayed my feelings!",
+   "Angel",
+   "Wall of\nthe Heart",
+   "A Third Power",
+   "The Angel Arrives",
+   "Must those born of Adam\nreturn to Adam?",
+   "Even if it destroys\nmankind...",
+   "This is...",
+   "Lilith",
+   "Angel... Annihilated"
+  ]
+ },
+ "STM051": {
+  "caps": [
+   "Matsushiro Second Test Site",
+   "Eva Unit-03\nActivation Test",
+   "Berserk",
+   "High-Energy\nReaction",
+   "The Thirteenth Angel",
+   "Bardiel Attacks",
+   "Unit-00 and Unit-02\nSilenced",
+   "So someone IS\nin there...",
+   "Refusal to Fight",
+   "Sync Fully Cut",
+   "Dummy Plug",
+   "System Released",
+   "Unit-03 Pilot\nConfirmed Alive",
+   null,
+   "Defying His Father",
+   "I'm disappointed in you.",
+   "Third Child Erased"
+  ],
+  "boxes": [
+   [
+    36.73,
+    37.0,
+    [
+     56,
+     100,
+     584,
+     380
+    ],
+    "Stop it!"
+   ],
+   [
+    39.12,
+    39.5,
+    [
+     72,
+     66,
+     566,
+     394
+    ],
+    "Father, stop it!"
+   ]
+  ]
+ },
+ "STM071": {
+  "caps": [
+   "The Fourteenth Angel",
+   "Zeruel Attacks",
+   "Sortie",
+   "Refusal",
+   "Intrusion",
+   "Unit-02 Wrecked",
+   "N2 Bomb",
+   "Unit-00 Silenced",
+   "Shinji...",
+   "There's something\nonly you can do.",
+   "Think for yourself.\nDecide for yourself.",
+   "what it is you should do..."
+  ]
+ },
+ "STM091": {
+  "caps": [
+   "Salvage Begins",
+   "One Who\nNever Returned",
+   "What do you wish for?",
+   "Aching Heart"
+  ]
+ },
+ "STM101": {
+  "caps": [
+   "In Satellite Orbit",
+   "The Fifteenth Angel",
+   "Arael Attacks",
+   "Psychological Attack",
+   "Mental Contamination",
+   "Erosion",
+   "Don't look\ninto my\nheart!",
+   "Stop\nit!",
+   "Central Dogma",
+   "The Lance of Longinus",
+   "Before SEELE makes its move,",
+   "it must all be finished.",
+   "Angel Annihilated"
+  ]
+ },
+ "STM111": {
+  "caps": [
+   "The Sixteenth Angel",
+   "Armisael Attacks",
+   "First Contact",
+   "Unit-00 Infiltrated",
+   "Is this my heart?",
+   "I want to become one with Ikari.",
+   "No...",
+   "Critical Point\nExceeded",
+   "Angel Annihilated"
+  ],
+  "boxes": [
+   [
+    17.12,
+    17.74,
+    [
+     62,
+     98,
+     578,
+     358
+    ],
+    "Unit-02\nCannot Activate"
+   ],
+   [
+    21.95,
+    22.63,
+    [
+     62,
+     98,
+     578,
+     358
+    ],
+    "Unit-01\nFreeze Lifted"
+   ]
+  ]
+ },
+ "STM141": {
+  "caps": [
+   "Losing Everything"
+  ]
+ },
+ "STS00": {
+  "caps": [
+   "Matsushiro Second Test Site",
+   "Eva Unit-03 Activation Test",
+   "A high-energy reaction was detected\ninside Unit-03.",
+   "Unit-03 suddenly went berserk,\nand Matsushiro was engulfed\nin flames.",
+   "Unit-03 kept up its advance,\nheading for Tokyo-3.",
+   "Commander Ikari wrote off\nEva Unit-03 and designated it\nan Angel.",
+   "Unit-00, Unit-01 and Unit-02\nformed a battle line at Nobeyama\nto intercept Unit-03.",
+   "Unit-00 and Unit-02 were both silenced.",
+   "The remaining Unit-01\nengaged Unit-03.",
+   "But Unit-01's pilot, Shinji Ikari,\nrefused to fight.",
+   "Another child was on board...\nThat was the main reason\nfor his refusal.",
+   "Commander Ikari cast aside\nthe pilot who refused to fight\nand activated the Dummy System,\nstill under testing.",
+   "Unit-01's eyes glowed red.\nHaving only defended until then,\nit drove Unit-03 into a corner.",
+   "Unit-03 was torn\nto pieces.",
+   "In Unit-01's hand\nwas the Entry Plug.",
+   "Shinji Ikari desperately\nresisted, but in vain:\nit was crushed\nin Unit-01's hand.",
+   "Amid the carnage before his eyes\ncame word that the pilot\nof Unit-03 had been rescued.\n\n\nShinji Ikari dared to hope.",
+   "But what he saw\nwas his friend,\nToji Suzuhara.",
+   "Shinji Ikari had refused to fight.",
+   null,
+   "He shut himself inside\nthe recovered Unit-01\nand defied Commander Ikari.",
+   "But it was in vain:\nhe was forcibly removed.",
+   "Of his own will, Shinji Ikari\ngot out of Unit-01\nand left NERV."
+  ]
+ },
+ "STS01": {
+  "caps": [
+   "The Fourteenth Angel",
+   "Tokyo-3\nDamaged",
+   "It attacked with firepower beyond\nanything the earlier Angels had.",
+   "Unit-02 engaged the Fourteenth\nAngel, which had broken into\nthe GeoFront.",
+   "She met it with every gun\nshe could carry.",
+   "But...",
+   "Unit-02 was wrecked...\nand put out of action.",
+   "Sync was cut just before\nher head was severed:\nAsuka Langley Soryu\nwas unharmed.",
+   "Unit-00 sortied,\nN2 bomb in hand.",
+   "But the Angel was unharmed;\nUnit-00 was wrecked...\nand put out of action.",
+   "Ryoji Kaji told Shinji Ikari\nthat he himself\ncould do nothing.",
+   "There's something\nonly you can do.",
+   "Think for yourself, and decide for yourself",
+   "what it is you should do...",
+   "And so,\nShinji Ikari\nbegan to run..."
+  ]
+ },
+ "STS061": {
+  "caps": [
+   "The Fourteenth Angel",
+   "Zeruel Attacks",
+   "Refusal",
+   "Interception",
+   "Unit-02 Wrecked",
+   "Unit-00 Silenced",
+   "Unit-01 Activated",
+   "Operational Limit",
+   "Reactivation",
+   "Sync Ratio\n400%",
+   "Awakening",
+   "Unit-01 Restrained",
+   "Shinji Ikari",
+   "Ego Border\nLost"
+  ]
+ },
+ "STS111": {
+  "caps": [
+   "The Sixteenth Angel",
+   "Armisael Attacks",
+   "First Contact",
+   "Unit-00 Infiltrated",
+   "Is this my heart?",
+   "I want to become one with Ikari.",
+   "No...",
+   "Critical Point\nExceeded",
+   "Angel Annihilated",
+   "Unit-00\nEntry Plug",
+   "Recovered",
+   "Rei Ayanami\nFate Unknown"
+  ],
+  "boxes": [
+   [
+    17.12,
+    17.74,
+    [
+     62,
+     98,
+     578,
+     358
+    ],
+    "Unit-02\nCannot Activate"
+   ],
+   [
+    21.95,
+    22.63,
+    [
+     62,
+     98,
+     578,
+     358
+    ],
+    "Unit-01\nFreeze Lifted"
+   ]
+  ]
+ },
+ "STS121": {
+  "caps": [
+   "Central Dogma",
+   null,
+   "Rei Ayanami's\nRoom --",
+   "Where Rei Ayanami\nwas born\nand raised",
+   "Discarded Evangelions",
+   "The Vanished Mother",
+   null,
+   "Dummy Plant",
+   "Dummy Plug",
+   "The Truth Behind It",
+   "Rei... Ayanami...",
+   "Man found God.",
+   "But God vanished.",
+   "Man tried to revive God himself.",
+   "Adam",
+   "From Adam, they built\na godlike human.",
+   "Evangelion",
+   "Soul -- Salvage",
+   "Destruction -- The Inhuman",
+   "Kaworu Nagisa",
+   "The Fifth Child"
+  ]
+ },
+ "STS141": {
+  "caps": [
+   "Intrusion",
+   "Special Agency NERV\nIsolated --",
+   "SEELE",
+   "Final Ultimatum",
+   "MAGI\nHacking Repelled",
+   "NERV Headquarters",
+   "Direct Occupation\nOrdered",
+   "All Hands"
+  ],
+  "boxes": [
+   [
+    32.48,
+    33.38,
+    [
+     68,
+     110,
+     578,
+     370
+    ],
+    "Level-One\nBattle Stations"
+   ]
+  ]
+ },
+ "EVA_ED": {
+  "caps": [],
+  "boxes": [
+   [
+    16.0,
+    30.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "\nCAST\nShinji Ikari: Megumi Ogata\nRei Ayanami: Megumi Hayashibara\nAsuka Langley Soryu: Yuko Miyamura\nMisato Katsuragi: Kotono Mitsuishi\nRitsuko Akagi: Yuriko Yamaguchi\n\n"
+   ],
+   [
+    31.0,
+    40.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "\nGendo Ikari: Fumihiko Tachiki\nKozo Fuyutsuki: Motomu Kiyokawa\nRyoji Kaji: Koichi Yamadera\nMaya Ibuki: Miki Nagasawa\nMakoto Hyuga: Hiro Yuki\nShigeru Aoba: Takehito Koyasu\n\n"
+   ],
+   [
+    41.0,
+    50.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "\nKaworu Nagisa: Akira Ishida\nHikari Horaki: Junko Iwao\nToji Suzuhara: Tomokazu Seki\nKensuke Aida: Tetsuya Iwanaga\nKeel Lorenz: Mugihito\nPorter: Hajime Iijima\n\n"
+   ],
+   [
+    51.0,
+    61.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "\n\nHawk: Daisuke Kirii\nYuji Katori: Ayumu Hasegawa\nHajime Suruga: Masaya Kato\nMitsuru Wakatake: Susumu Chiba\nHitomi Kaga: Satsuki Yukino\n\n"
+   ],
+   [
+    62.0,
+    74.96,
+    [
+     0,
+     52,
+     640,
+     338
+    ],
+    "Executive Producer\nSanji Fujiwara\nGeneral Producer\nShigeyuki Teruyama\nProducer\nHiroyuki Otaka\nAssistant Producer\nShinjiro Kimura\n"
+   ],
+   [
+    75.0,
+    84.96,
+    [
+     0,
+     52,
+     640,
+     388
+    ],
+    "\n\nDirector\nShinichi Sakamoto\nAssistant Director\nTsutomu Uchiyama\nProduction Manager\nTakahiko Yanagisawa\n\n\n"
+   ],
+   [
+    85.0,
+    96.96,
+    [
+     0,
+     52,
+     640,
+     400
+    ],
+    "\n\nVOICE RECORDING STAFF\nDirection: Hideyuki Tanaka\nEngineer: Masatsugu Kokubu\n(AUDIO TANAKA)\nStudio: a Spring Studio\nCasting: Megumi Toyama (Ozawa Office)\n\n\n"
+   ],
+   [
+    97.0,
+    108.96,
+    [
+     0,
+     52,
+     640,
+     400
+    ],
+    "\nSound Production\nAUDIO TANAKA Co., Ltd.\nGame Music\nTakehiko Uesugi, Shinichi Sakamoto\n3D Movie Sound / Movie Sound Effects\nYutaka Takahashi\nSound Cooperation\nT's MUSIC Co., Ltd.\n\n"
+   ],
+   [
+    109.0,
+    118.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "\nOriginal Game Scenario\nRipo Gondawara\nScenario Production\nWeston Bit Entertainment Inc.\nProgram\nTakanori Kurihara, Hideaki Yamana\n\n"
+   ],
+   [
+    119.0,
+    127.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "\n\nScript\nMasatane Murakami, Hiroshi Ito\nGame Graphics\nKensaku Ozawa, Maki Ozora\nMina Morioka, Kenji Miyawaki\n\n"
+   ],
+   [
+    128.0,
+    134.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "\n\nCharacter Design\nShunji Suzuki\nAnimation Director\nMasahiro Sekiguchi\n\n\n"
+   ],
+   [
+    135.0,
+    145.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "\nKey Animation\nMook Animation Inc.\nToshihide Sotodate, Masahiro Sekiguchi\nI-move Inc.\nWao World Inc.\nNorikatsu Nakano, Ryo Takahashi, Tomohito Naka\nYoshikazu Sato, Ryuichi Baba\n"
+   ],
+   [
+    146.0,
+    154.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "Clean-Up\nMook Animation Inc.\nYuma Ko, Manami Tazumi, Mika Tadokoro\nHaruna Tsutsui, Kazuto Ideguchi\nMiyuki Hara, Akihito Fujiwara, Jun Mita\nAkihide Hayashi, Kanade Watanabe\nWao World Inc.\nMiyuki Goto, Hiroko Yoshida\n"
+   ],
+   [
+    155.0,
+    163.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "\nAnimation Production Assistants\nTatsuya Okuda, Yosuke Hatta, Taku Horie\nBackground Art\nArgyle Ltd.\nHiroshi Shiraishi\nBackground Art Production Manager\nHideo Fujii\n"
+   ],
+   [
+    164.0,
+    176.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "Art Direction\nMakoto Tochiya\nCG Coloring\nMakoto Tochiya, Zodiac, Akiko Kikuya\nSahori Hashidate, KTO, TAKAYUKI\nYoshikatsu Tachima, Remon Furukawa\nAyako, R-STYLE, Norainu\nRaffaello T, Kaori\n"
+   ],
+   [
+    177.0,
+    188.96,
+    [
+     0,
+     52,
+     640,
+     412
+    ],
+    "\n\nEvent Background Coloring\nstudio-outline, KAZ\nProduction Management\nApril Data Design Inc.\nKoshi Hamada, Mie Arai, Hiroshi Ito\nYuki Fujita, Takahisa Horiuchi\n\n\n"
+   ],
+   [
+    189.0,
+    196.96,
+    [
+     0,
+     52,
+     640,
+     412
+    ],
+    "\n\nProduction Cooperation\nTogo Production Inc.\n3D Movie Production\nMedia Vision Design Office\nAdvertising Movie Production\nKenichiro Ishii\n\n\n"
+   ],
+   [
+    197.0,
+    205.96,
+    [
+     0,
+     52,
+     640,
+     374
+    ],
+    "\n\nSpecial Thanks\nMasaya Kaneko, Kazuyoshi Tsugawa\nAkihiko Morihiro, Yuya Kikuchi\nNaoki Katayanagi, Takahiro Tsuchiya\nNoriyuki Wakasugi\n\n\n"
+   ],
+   [
+    206.0,
+    215.96,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "\n\nOriginal Work\nGAINAX / khara\nSupervision\nGAINAX\n\n\n"
+   ],
+   [
+    216.0,
+    230.0,
+    [
+     0,
+     52,
+     640,
+     330
+    ],
+    "\n\n\nProduced by\nCYBERFRONT\n\n\n\n"
+   ]
+  ],
+  "_note": "times are picture index / 23.976 (moviecap convention; this movie runs at 29.97 pictures a second, so real seconds x 1.25). staff credits scroll sideways (vertical Japanese) over the ending: shown as English pages on a black box"
+ },
+ "E17_00": {
+  "caps": [],
+  "boxes": [
+   [
+    1.0,
+    2.36,
+    [
+     158,
+     144,
+     484,
+     232
+    ],
+    "Meanwhile --"
+   ],
+   [
+    2.39,
+    3.86,
+    [
+     96,
+     144,
+     564,
+     232
+    ],
+    "First Municipal Junior High --"
+   ],
+   [
+    3.89,
+    5.63,
+    [
+     96,
+     144,
+     564,
+     232
+    ],
+    "Toji Suzuhara --"
+   ]
+  ],
+  "_note": "picture is 640x384 (not 640x448): box coordinates are in 640x384 picture pixels. moviecap.py assumes 640x448 (frames(), W/H) and must handle this size before these can be built; scan found nothing in these movies for that reason."
+ },
+ "E17_01": {
+  "caps": [],
+  "boxes": [
+   [
+    1.0,
+    2.48,
+    [
+     158,
+     144,
+     484,
+     232
+    ],
+    "Meanwhile --"
+   ],
+   [
+    2.52,
+    5.27,
+    [
+     54,
+     304,
+     572,
+     384
+    ],
+    "NERV First Branch, USA"
+   ]
+  ],
+  "_note": "picture is 640x384 (not 640x448): box coordinates are in 640x384 picture pixels. moviecap.py assumes 640x448 (frames(), W/H) and must handle this size before these can be built; scan found nothing in these movies for that reason."
+ },
+ "E18_00": {
+  "caps": [],
+  "boxes": [
+   [
+    1.0,
+    2.48,
+    [
+     158,
+     144,
+     484,
+     232
+    ],
+    "Meanwhile --"
+   ],
+   [
+    2.52,
+    4.27,
+    [
+     140,
+     144,
+     534,
+     232
+    ],
+    "Japanese Airspace --"
+   ],
+   [
+    5.72,
+    8.52,
+    [
+     80,
+     334,
+     566,
+     384
+    ],
+    "Ekta 64 to Neopan 400."
+   ],
+   [
+    8.56,
+    11.4,
+    [
+     80,
+     334,
+     566,
+     384
+    ],
+    "Cumulonimbus confirmed on course ahead."
+   ],
+   [
+    11.58,
+    14.64,
+    [
+     80,
+     334,
+     566,
+     384
+    ],
+    "Neopan 400, confirmed."
+   ],
+   [
+    14.74,
+    16.4,
+    [
+     80,
+     334,
+     566,
+     384
+    ],
+    "Pressure in the clouds poses no problem."
+   ],
+   [
+    16.46,
+    19.02,
+    [
+     80,
+     334,
+     566,
+     384
+    ],
+    "Hold course. Keep to the arrival time."
+   ],
+   [
+    19.35,
+    21.03,
+    [
+     80,
+     334,
+     566,
+     384
+    ],
+    "Ekta 64, roger."
+   ]
+  ],
+  "_note": "picture is 640x384 (not 640x448): box coordinates are in 640x384 picture pixels. moviecap.py assumes 640x448 (frames(), W/H) and must handle this size before these can be built; scan found nothing in these movies for that reason."
+ },
+ "INS021": {
+  "caps": [],
+  "subs": [
+   [
+    3.1,
+    5.9,
+    "In any case, the situation at 1st Branch is all right, then?"
+   ],
+   [
+    5.95,
+    9.2,
+    "Let the MAGI decide."
+   ]
+  ],
+  "_asr": "both lines heard by the user 2026-12-22 (models had とにかく ○○の状況は無事なんだな / …はMAGIに判断させる)"
+ }
+}

@@ -1,0 +1,6464 @@
+{
+ "_about": [
+  "English for the Japanese text in the game’s pictures (SPD files). Read by tools/picedit.py.",
+  "places: one English name per place number nn; used by TAG_nnA/B/F (map tags), PLC0nn (name plates) and the title of INF0nn (info cards).",
+  "inf: INF cards. desc = line(s) top right (omit = the placeholder 'something will go here' is just erased), access = the 'people with access' line, title_text = title when the number has no place entry.",
+  "buttons: PA_Bnnn map buttons, the lines as drawn (short names; same place = same words as in places).",
+  "cards: episode title cards: SC_x (small card) and SBx (full black screen). ep = small line, title = big line(s), sub = second smaller line. sb = layout of the SB screen: ep corner tl/tr/bl/br/none, box/align/valign of the title.",
+  "captions: TPnnnn time/place captions (black screens).",
+  "pictures: anything else, written out as a list of operations (see tools/picedit.py).",
+  "styles: fonts (C:/Windows/Fonts), size in pixels, colours sampled from the Japanese art."
+ ],
+ "styles": {
+  "tag_A": {
+   "font": "timesbd.ttf",
+   "size": 36,
+   "align": "right",
+   "valign": "baseline",
+   "baseline": 65,
+   "gradient": {
+    "dir": "x",
+    "stops": [
+     [
+      0,
+      [
+       0,
+       185,
+       79
+      ]
+     ],
+     [
+      0.3,
+      [
+       6,
+       185,
+       83
+      ]
+     ],
+     [
+      1,
+      [
+       122,
+       185,
+       150
+      ]
+     ]
+    ]
+   },
+   "stroke": 2,
+   "stroke_color": [
+    12,
+    12,
+    12
+   ],
+   "stroke_alpha": 225,
+   "condense": 0.8,
+   "min_size": 28
+  },
+  "tag_B": {
+   "font": "timesbd.ttf",
+   "size": 36,
+   "align": "right",
+   "valign": "baseline",
+   "baseline": 65,
+   "gradient": {
+    "dir": "x",
+    "stops": [
+     [
+      0,
+      [
+       104,
+       117,
+       161
+      ]
+     ],
+     [
+      1,
+      [
+       141,
+       148,
+       172
+      ]
+     ]
+    ]
+   },
+   "stroke": 2,
+   "stroke_color": [
+    12,
+    12,
+    12
+   ],
+   "stroke_alpha": 225,
+   "condense": 0.8,
+   "min_size": 28
+  },
+  "tag_F": {
+   "font": "timesbd.ttf",
+   "size": 36,
+   "align": "right",
+   "valign": "baseline",
+   "baseline": 65,
+   "color": [
+    136,
+    136,
+    136
+   ],
+   "stroke": 2,
+   "stroke_color": [
+    12,
+    12,
+    12
+   ],
+   "stroke_alpha": 225,
+   "condense": 0.8,
+   "min_size": 28
+  },
+  "plc": {
+   "font": "arialbd.ttf",
+   "size": 23,
+   "align": "right",
+   "valign": "baseline",
+   "baseline": 30,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "stroke": 1,
+   "stroke_color": [
+    31,
+    31,
+    31
+   ],
+   "condense": 0.8,
+   "min_size": 15
+  },
+  "inf_title": {
+   "font": "timesbd.ttf",
+   "size": 31,
+   "sx": 0.84,
+   "align": "left",
+   "valign": "baseline",
+   "baseline": 132,
+   "color": [
+    0,
+    255,
+    210
+   ],
+   "stroke": 1,
+   "stroke_color": [
+    14,
+    146,
+    17
+   ],
+   "condense": 0.7,
+   "min_size": 24
+  },
+  "inf_desc": {
+   "font": "arialbd.ttf",
+   "size": 18,
+   "align": "left",
+   "valign": "top",
+   "lead": 1.25,
+   "color": [
+    255,
+    196,
+    126
+   ],
+   "stroke": 1,
+   "stroke_color": [
+    0,
+    0,
+    0
+   ],
+   "condense": 0.85,
+   "min_size": 13
+  },
+  "pab": {
+   "font": "arialbd.ttf",
+   "size": 13,
+   "align": "left",
+   "valign": "middle",
+   "lead": 1.05,
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "stroke": 1,
+   "stroke_color": [
+    20,
+    20,
+    20
+   ],
+   "condense": 0.66,
+   "min_size": 11
+  },
+  "sc_ep": {
+   "font": "timesbd.ttf",
+   "size": 38,
+   "align": "right",
+   "valign": "baseline",
+   "baseline": 34,
+   "color": [
+    232,
+    232,
+    232
+   ],
+   "condense": 0.85
+  },
+  "sc_title": {
+   "font": "timesbd.ttf",
+   "size": 66,
+   "align": "right",
+   "valign": "baseline",
+   "baseline": 98,
+   "color": [
+    232,
+    232,
+    232
+   ],
+   "condense": 0.8,
+   "min_size": 34
+  },
+  "sc_title2": {
+   "font": "timesbd.ttf",
+   "size": 62,
+   "align": "right",
+   "valign": "top",
+   "lead": 0.92,
+   "color": [
+    232,
+    232,
+    232
+   ],
+   "condense": 0.8,
+   "min_size": 30
+  },
+  "sc_sub": {
+   "font": "timesbd.ttf",
+   "size": 40,
+   "align": "right",
+   "valign": "middle",
+   "color": [
+    232,
+    232,
+    232
+   ],
+   "condense": 0.8,
+   "min_size": 22
+  },
+  "sb_ep": {
+   "font": "timesbd.ttf",
+   "size": 72,
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "condense": 0.85,
+   "min_size": 40
+  },
+  "sb_title": {
+   "font": "timesbd.ttf",
+   "size": 180,
+   "lead": 0.92,
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "condense": 0.8,
+   "min_size": 50
+  },
+  "sb_sub": {
+   "font": "timesbd.ttf",
+   "size": 70,
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "condense": 0.8,
+   "min_size": 36
+  },
+  "tp": {
+   "font": "timesbd.ttf",
+   "size": 86,
+   "align": "center",
+   "valign": "middle",
+   "lead": 1.05,
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "condense": 0.85,
+   "min_size": 50
+  },
+  "tp_place": {
+   "font": "timesbd.ttf",
+   "size": 74,
+   "align": "center",
+   "valign": "middle",
+   "lead": 1.05,
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "condense": 0.85,
+   "min_size": 40
+  },
+  "tp_white": {
+   "font": "timesbd.ttf",
+   "size": 62,
+   "align": "center",
+   "valign": "middle",
+   "lead": 1.05,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "condense": 0.85,
+   "min_size": 36
+  },
+  "tp_line": {
+   "font": "times.ttf",
+   "size": 32,
+   "align": "left",
+   "valign": "top",
+   "lead": 1.1,
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "condense": 0.85,
+   "min_size": 22
+  },
+  "credit": {
+   "font": "bahnschrift.ttf",
+   "size": 17,
+   "align": "right",
+   "valign": "baseline",
+   "color": [
+    0,
+    0,
+    0
+   ],
+   "stroke": 1,
+   "stroke_color": [
+    26,
+    56,
+    117
+   ],
+   "glow": {
+    "radius": 1.5,
+    "color": [
+     26,
+     56,
+     117
+    ],
+    "alpha": 255,
+    "strength": 2.0
+   }
+  },
+  "menu_big": {
+   "font": "impact.ttf",
+   "size": 32,
+   "align": "center",
+   "valign": "middle",
+   "stroke": 1,
+   "condense": 0.8,
+   "min_size": 20
+  },
+  "rs_big": {
+   "font": "impact.ttf",
+   "size": 40,
+   "align": "center",
+   "valign": "middle",
+   "stroke": 2,
+   "condense": 0.8,
+   "min_size": 24
+  },
+  "opt_label": {
+   "font": "impact.ttf",
+   "size": 32,
+   "align": "left",
+   "valign": "middle",
+   "stroke": 2,
+   "condense": 0.85,
+   "min_size": 22
+  },
+  "opt_value": {
+   "font": "impact.ttf",
+   "size": 27,
+   "align": "center",
+   "valign": "middle",
+   "stroke": 2,
+   "condense": 0.75,
+   "min_size": 18
+  },
+  "csmenu": {
+   "font": "arialbd.ttf",
+   "size": 20,
+   "align": "left",
+   "valign": "middle",
+   "stroke": 1,
+   "condense": 0.75,
+   "min_size": 15
+  },
+  "alert": {
+   "font": "arialbd.ttf",
+   "size": 18,
+   "align": "center",
+   "valign": "middle",
+   "stroke": 1,
+   "condense": 0.85,
+   "min_size": 14,
+   "color": [
+    176,
+    73,
+    25
+   ],
+   "stroke_color": [
+    20,
+    4,
+    4
+   ]
+  },
+  "hint": {
+   "font": "arialbd.ttf",
+   "size": 21,
+   "align": "left",
+   "valign": "middle",
+   "condense": 0.8,
+   "min_size": 15
+  },
+  "gauge": {
+   "font": "arialbd.ttf",
+   "size": 19,
+   "align": "left",
+   "valign": "middle",
+   "stroke": 1,
+   "condense": 0.75,
+   "min_size": 12
+  },
+  "map_uc": {
+   "font": "timesbd.ttf",
+   "size": 44,
+   "align": "center",
+   "valign": "middle",
+   "lead": 1.0,
+   "gradient": {
+    "dir": "y",
+    "stops": [
+     [
+      0,
+      [
+       16,
+       118,
+       75
+      ]
+     ],
+     [
+      1,
+      [
+       5,
+       178,
+       75
+      ]
+     ]
+    ]
+   },
+   "stroke": 3,
+   "stroke_color": [
+    0,
+    0,
+    0
+   ],
+   "glow": {
+    "radius": 2,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "alpha": 200,
+    "strength": 1.5
+   },
+   "condense": 0.85,
+   "min_size": 30
+  },
+  "expla": {
+   "font": "georgiab.ttf",
+   "size": 21,
+   "align": "center",
+   "valign": "middle",
+   "color": [
+    184,
+    119,
+    136
+   ],
+   "condense": 0.85,
+   "min_size": 15
+  },
+  "tu_header": {
+   "font": "arialbd.ttf",
+   "size": 22,
+   "align": "right",
+   "valign": "middle",
+   "color": [
+    181,
+    181,
+    181
+   ],
+   "stroke": 1,
+   "stroke_color": [
+    40,
+    40,
+    40
+   ],
+   "condense": 0.85,
+   "min_size": 16
+  },
+  "tu_callout": {
+   "font": "arialbd.ttf",
+   "size": 18,
+   "align": "left",
+   "valign": "middle",
+   "lead": 1.2,
+   "color": [
+    132,
+    253,
+    143
+   ],
+   "condense": 0.8,
+   "min_size": 13
+  },
+  "cr_role": {
+   "font": "arialbd.ttf",
+   "size": 15,
+   "align": "center",
+   "valign": "middle",
+   "color": [
+    185,
+    111,
+    0
+   ],
+   "condense": 0.7,
+   "min_size": 11
+  },
+  "cr_rel": {
+   "font": "arialbd.ttf",
+   "size": 14,
+   "align": "center",
+   "valign": "middle",
+   "color": [
+    0,
+    0,
+    0
+   ],
+   "condense": 0.75,
+   "min_size": 11
+  },
+  "tu_map": {
+   "font": "arialbd.ttf",
+   "size": 15,
+   "align": "right",
+   "valign": "middle",
+   "stroke": 1,
+   "condense": 0.72,
+   "min_size": 9
+  },
+  "tu_menu": {
+   "font": "arialbd.ttf",
+   "size": 13,
+   "align": "right",
+   "valign": "middle",
+   "stroke": 1,
+   "condense": 0.8,
+   "min_size": 9
+  }
+ },
+ "groups": {
+  "TAG": {
+   "box": [
+    330,
+    30,
+    592,
+    76
+   ]
+  },
+  "PLC": {
+   "plate": [
+    0,
+    0,
+    0,
+    108
+   ],
+   "erase": [
+    6,
+    6,
+    202,
+    35
+   ],
+   "box": [
+    10,
+    7,
+    201,
+    34
+   ]
+  },
+  "INF": {
+   "desc_erase": [
+    188,
+    4,
+    640,
+    101
+   ],
+   "clean_row": 99,
+   "title_erase": [
+    24,
+    106,
+    470,
+    140
+   ],
+   "title_box": [
+    36,
+    106,
+    470,
+    139
+   ],
+   "desc_box": [
+    201,
+    9,
+    632,
+    56
+   ],
+   "access_box": [
+    221,
+    72,
+    632,
+    98
+   ]
+  },
+  "PA_B": {
+   "erase": [
+    5,
+    7,
+    59,
+    73
+   ],
+   "bg": [
+    66,
+    66,
+    66
+   ],
+   "box": [
+    7,
+    9,
+    59,
+    71
+   ]
+  },
+  "TU": {
+   "header_erase": [
+    424,
+    22,
+    636,
+    57
+   ],
+   "header_box": [
+    430,
+    22,
+    614,
+    57
+   ],
+   "callout_colors": [
+    [
+     132,
+     253,
+     143
+    ],
+    [
+     97,
+     186,
+     105
+    ],
+    [
+     62,
+     118,
+     67
+    ],
+    [
+     123,
+     236,
+     133
+    ]
+   ]
+  }
+ },
+ "places": {
+  "00": {
+   "ja": "プールサイド",
+   "name": "Poolside"
+  },
+  "01": {
+   "ja": "病院内 通路",
+   "name": "Hospital Corridor"
+  },
+  "02": {
+   "ja": "病院",
+   "name": "Hospital"
+  },
+  "03": {
+   "ja": "シャワー室",
+   "name": "Shower Room"
+  },
+  "04": {
+   "ja": "エスカレーター前",
+   "name": "Escalator Landing"
+  },
+  "05": {
+   "ja": "エレベーター前",
+   "name": "Elevator Lobby"
+  },
+  "06": {
+   "ja": "パイロット控室",
+   "name": "Pilots’ Lounge"
+  },
+  "07": {
+   "ja": "ネルフ内 通路",
+   "name": "NERV Corridor"
+  },
+  "11": {
+   "ja": "諜報部執務室",
+   "name": "Intelligence Office"
+  },
+  "12": {
+   "ja": "加持の部屋",
+   "name": "Kaji’s Room"
+  },
+  "13": {
+   "ja": "ヒトミの研究室",
+   "name": "Hitomi’s Lab"
+  },
+  "14": {
+   "ja": "ミサトの執務室",
+   "name": "Misato’s Office"
+  },
+  "15": {
+   "ja": "リツコの研究室",
+   "name": "Ritsuko’s Lab"
+  },
+  "16": {
+   "ja": "総司令執務室",
+   "name": "Commander’s Office"
+  },
+  "17": {
+   "ja": "発令所",
+   "name": "Command Center"
+  },
+  "18": {
+   "ja": "ネルフ内 休憩室",
+   "name": "NERV Break Room"
+  },
+  "19": {
+   "ja": "第３ケイジ",
+   "name": "Cage 3"
+  },
+  "20": {
+   "ja": "第７ケイジ",
+   "name": "Cage 7"
+  },
+  "21": {
+   "ja": "拘留室",
+   "name": "Detention Room"
+  },
+  "22": {
+   "ja": "尋問室",
+   "name": "Interrogation Room"
+  },
+  "23": {
+   "ja": "起動実験室",
+   "name": "Activation Test Room"
+  },
+  "24": {
+   "ja": "ネルフ内 通路",
+   "name": "NERV Corridor"
+  },
+  "25": {
+   "ja": "ダミープラグ格納庫",
+   "name": "Dummy Plug Hangar"
+  },
+  "26": {
+   "ja": "人工進化研究所",
+   "name": "Artificial Evolution Lab"
+  },
+  "27": {
+   "ja": "エヴァ廃棄場",
+   "name": "Eva Disposal Site"
+  },
+  "28": {
+   "ja": "ダミープラント",
+   "name": "Dummy Plant"
+  },
+  "30": {
+   "ja": "スイカ畑",
+   "name": "Watermelon Patch"
+  },
+  "31": {
+   "ja": "第壱中学校 校門",
+   "name": "First Junior High Gate"
+  },
+  "32": {
+   "ja": "第壱中学校",
+   "name": "First Junior High"
+  },
+  "33": {
+   "ja": "スイカ畑",
+   "name": "Watermelon Patch"
+  },
+  "35": {
+   "ja": "綾波宅前",
+   "name": "Outside Rei’s Apartment"
+  },
+  "38": {
+   "ja": "廃工場",
+   "name": "Abandoned Factory"
+  },
+  "40": {
+   "ja": "第３新東京市 路上",
+   "name": "Tokyo-3 Street"
+  },
+  "41": {
+   "ja": "第３新東京市 郊外",
+   "name": "Tokyo-3 Outskirts"
+  },
+  "42": {
+   "ja": "第３新東京市 住宅地",
+   "name": "Tokyo-3 Residential Area"
+  },
+  "44": {
+   "ja": "芦ノ湖 湖畔",
+   "name": "Lake Ashi Shore"
+  }
+ },
+ "inf": {
+  "000": {},
+  "001": {},
+  "002": {},
+  "003": {},
+  "004": {},
+  "005": {},
+  "006": {},
+  "007": {
+   "desc": "Corridor A"
+  },
+  "008": {
+   "desc": "Corridor B",
+   "title_text": "NERV Corridor"
+  },
+  "009": {
+   "desc": "Damaged Corridor A",
+   "title_text": "NERV Corridor"
+  },
+  "010": {
+   "desc": "Damaged Corridor B",
+   "title_text": "NERV Corridor"
+  },
+  "011": {
+   "desc": [
+    "Intelligence Division, Section 1:",
+    "Kyoya Kenzaki’s office"
+   ]
+  },
+  "012": {},
+  "013": {},
+  "014": {
+   "desc": [
+    "Tactical Operations Division, Operations",
+    "Section 1 Chief: Misato Katsuragi’s office"
+   ],
+   "access": "Access: Misato Katsuragi"
+  },
+  "015": {
+   "desc": [
+    "Technology Development Division,",
+    "Section 1: Ritsuko Akagi’s lab"
+   ],
+   "access": "Access: Ritsuko Akagi"
+  },
+  "016": {
+   "desc": "Office of the Commander of the special agency NERV",
+   "access": "Access: Gendo Ikari, Kozo Fuyutsuki"
+  },
+  "017": {},
+  "018": {},
+  "019": {
+   "desc": "A cage under heavy guard",
+   "access": "Access: Ritsuko Akagi"
+  },
+  "020": {},
+  "021": {},
+  "022": {},
+  "023": {},
+  "024": {},
+  "025": {},
+  "026": {},
+  "027": {},
+  "028": {
+   "desc": "Dummy Plant (Lit)"
+  },
+  "029": {
+   "desc": "Dummy Plant (Dark)",
+   "title_text": "Dummy Plant"
+  },
+  "030": {
+   "desc": "Watermelon Patch (Day)"
+  },
+  "031": {},
+  "032": {},
+  "033": {
+   "desc": "Watermelon Patch (Night)"
+  },
+  "035": {},
+  "038": {
+   "desc": "Abandoned Factory (Outside)"
+  },
+  "039": {
+   "desc": "Abandoned Factory (Inside)",
+   "title_text": "Abandoned Factory"
+  },
+  "040": {},
+  "041": {},
+  "042": {},
+  "043": {
+   "desc": "Lake Ashi Shore (Night)",
+   "title_text": "Lake Ashi Shore"
+  },
+  "044": {
+   "desc": "Lake Ashi Shore (Day)"
+  },
+  "045": {
+   "title": false
+  }
+ },
+ "buttons": {
+  "004": [
+   "Escalator",
+   "Landing"
+  ],
+  "009": [
+   "Damaged",
+   "Corridor",
+   "A"
+  ],
+  "010": [
+   "Damaged",
+   "Corridor",
+   "B"
+  ],
+  "011": [
+   "Intelli-",
+   "gence",
+   "Office"
+  ],
+  "012": [
+   "Kaji’s",
+   "Room"
+  ],
+  "013": [
+   "Hitomi’s",
+   "Lab"
+  ],
+  "014": [
+   "Misato’s",
+   "Office"
+  ],
+  "015": [
+   "Ritsuko’s",
+   "Lab"
+  ],
+  "023": [
+   "Activation",
+   "Test",
+   "Room"
+  ],
+  "024": [
+   "Mirror",
+   "Room"
+  ],
+  "025": [
+   "Dummy",
+   "Plug",
+   "Hangar"
+  ],
+  "026": [
+   "Artificial",
+   "Evolution",
+   "Lab"
+  ],
+  "027": [
+   "Eva",
+   "Disposal",
+   "Site"
+  ],
+  "028": [
+   "Dummy",
+   "Plant 1"
+  ],
+  "029": [
+   "Dummy",
+   "Plant 2"
+  ],
+  "033": [
+   "School",
+   "Reception",
+   "Room"
+  ],
+  "036": [
+   "Rei’s",
+   "Room"
+  ],
+  "038": [
+   "Outside",
+   "Abandoned",
+   "Factory"
+  ],
+  "040": [
+   "Street A",
+   "Day"
+  ],
+  "041": [
+   "Street B",
+   "Day"
+  ],
+  "042": [
+   "Street C",
+   "Evening"
+  ],
+  "044": [
+   "Lake Ashi",
+   "Shore"
+  ]
+ },
+ "cards": {
+  "B1_1": {
+   "ja": "第壱話 黒い帰還",
+   "ep": "Episode 1",
+   "title": "Black Return",
+   "sb": {
+    "ep": "tl",
+    "align": "right",
+    "valign": "bottom"
+   }
+  },
+  "B1_2": {
+   "ja": "第弐話 嵐の前",
+   "ep": "Episode 2",
+   "title": [
+    "Before",
+    "the Storm"
+   ],
+   "sb": {
+    "ep": "br",
+    "align": "left",
+    "valign": "top"
+   }
+  },
+  "B1_3": {
+   "ja": "第参話 忍び寄る闇",
+   "ep": "Episode 3",
+   "title": [
+    "Creeping",
+    "Darkness"
+   ],
+   "sb": {
+    "ep": "bl",
+    "align": "right",
+    "valign": "top"
+   }
+  },
+  "B1_4": {
+   "ja": "第四話 内なる敵",
+   "ep": "Episode 4",
+   "title": [
+    "The Enemy",
+    "Within"
+   ],
+   "sb": {
+    "ep": "bl",
+    "align": "right",
+    "valign": "top"
+   }
+  },
+  "B2_1": {
+   "ja": "第伍話 ふたつの爆発",
+   "ep": "Episode 5",
+   "title": [
+    "Two",
+    "Explosions"
+   ],
+   "sb": {
+    "ep": "bl",
+    "align": "right",
+    "valign": "top"
+   }
+  },
+  "B2_2": {
+   "ja": "第六話 脅威、の覚醒",
+   "ep": "Episode 6",
+   "title": [
+    "Awakening,",
+    "of a Threat"
+   ],
+   "sb": {
+    "ep": "tr",
+    "align": "left",
+    "valign": "bottom"
+   }
+  },
+  "B2_3": {
+   "ja": "第七話 黒き壁",
+   "ep": "Episode 7",
+   "title": [
+    "The Black",
+    "Wall"
+   ],
+   "sb": {
+    "ep": "br",
+    "align": "left",
+    "valign": "top"
+   }
+  },
+  "B3_1": {
+   "ja": "第八話 命の代償",
+   "ep": "Episode 8",
+   "title": [
+    "The Price",
+    "of Life"
+   ],
+   "sb": {
+    "ep": "tr",
+    "align": "left",
+    "valign": "bottom"
+   }
+  },
+  "B3_2": {
+   "ja": "第九話 小さな綻び",
+   "ep": "Episode 9",
+   "title": [
+    "A Small",
+    "Crack"
+   ],
+   "sb": {
+    "ep": "bl",
+    "align": "right",
+    "valign": "top"
+   }
+  },
+  "B3_3": {
+   "ja": "第拾話 エヴァの暴動",
+   "ep": "Episode 10",
+   "title": [
+    "The Eva",
+    "Riot"
+   ],
+   "sb": {
+    "ep": "bl",
+    "align": "right",
+    "valign": "top"
+   }
+  },
+  "B3_4": {
+   "ja": "第拾壱話 壊れたもの",
+   "ep": "Episode 11",
+   "title": [
+    "Broken",
+    "Things"
+   ],
+   "sb": {
+    "ep": "tr",
+    "align": "left",
+    "valign": "bottom"
+   }
+  },
+  "B4_1": {
+   "ja": "第拾弐話 渚カヲル",
+   "ep": "Episode 12",
+   "title": [
+    "Kaworu",
+    "Nagisa"
+   ],
+   "sb": {
+    "ep": "tr",
+    "align": "left",
+    "valign": "bottom"
+   }
+  },
+  "B4_2A": {
+   "ja": "第拾参話 命の選択",
+   "ep": "Episode 13",
+   "title": [
+    "A Choice",
+    "of Life"
+   ],
+   "sb": {
+    "ep": "tl",
+    "align": "right",
+    "valign": "bottom"
+   }
+  },
+  "B4_2B": {
+   "ja": "第拾参話 託された未来",
+   "ep": "Episode 13",
+   "title": [
+    "The Future",
+    "Entrusted"
+   ],
+   "sb": {
+    "ep": "bl",
+    "align": "right",
+    "valign": "top"
+   }
+  },
+  "B4_2C": {
+   "ja": "第拾参話 アスカ 母の温もりの中で",
+   "ep": "Episode 13",
+   "title": "Asuka",
+   "sub": "In Her Mother’s Warmth",
+   "sb": {
+    "ep": "tr",
+    "box": [
+     20,
+     100,
+     620,
+     262
+    ],
+    "align": "left",
+    "valign": "top",
+    "sub_box": [
+     20,
+     270,
+     620,
+     430
+    ],
+    "sub_align": "right"
+   }
+  },
+  "B4_2D": {
+   "ja": "第拾参話 レイ 人として",
+   "ep": "Episode 13",
+   "title": "Rei",
+   "sub": "As a Human",
+   "sb": {
+    "ep": "tl",
+    "box": [
+     20,
+     104,
+     620,
+     320
+    ],
+    "align": "right",
+    "valign": "top",
+    "sub_box": [
+     20,
+     330,
+     620,
+     430
+    ],
+    "sub_align": "right"
+   }
+  },
+  "H1_2": {
+   "ja": "第弐話 実験素材",
+   "ep": "Episode 2",
+   "title": [
+    "Test",
+    "Material"
+   ],
+   "sb": {
+    "ep": "br",
+    "align": "left",
+    "valign": "top"
+   }
+  },
+  "H1_3": {
+   "ja": "第参話 ブラックボックス",
+   "ep": "Episode 3",
+   "title": [
+    "Black",
+    "Box"
+   ],
+   "sb": {
+    "ep": "tr",
+    "align": "left",
+    "valign": "bottom"
+   }
+  },
+  "H1_4": {
+   "ja": "第四話 人類補完計画",
+   "ep": "Episode 4",
+   "title": [
+    "Human Instrumentality",
+    "Project"
+   ],
+   "sb": {
+    "ep": "tl",
+    "align": "right",
+    "valign": "bottom"
+   }
+  },
+  "H2_1": {
+   "ja": "第伍話 冬月、拉致",
+   "ep": "Episode 5",
+   "title": [
+    "Fuyutsuki,",
+    "Abducted"
+   ],
+   "sb": {
+    "ep": "tr",
+    "align": "left",
+    "valign": "bottom"
+   }
+  },
+  "H2_2": {
+   "ja": "第六話 サードインパクト",
+   "ep": "Episode 6",
+   "title": [
+    "Third",
+    "Impact"
+   ],
+   "sb": {
+    "ep": "tl",
+    "align": "right",
+    "valign": "bottom"
+   }
+  },
+  "H2_3": {
+   "ja": "第七話 二重スパイ",
+   "ep": "Episode 7",
+   "title": [
+    "Double",
+    "Agent"
+   ],
+   "sb": {
+    "ep": "tr",
+    "align": "left",
+    "valign": "bottom"
+   }
+  },
+  "H2_4": {
+   "ja": "第八話 四号機、起動",
+   "ep": "Episode 8",
+   "title": [
+    "Unit-04,",
+    "Activation"
+   ],
+   "sb": {
+    "ep": "bl",
+    "align": "right",
+    "valign": "top"
+   }
+  },
+  "H3_1": {
+   "ja": "第九話 地下の巨人",
+   "ep": "Episode 9",
+   "title": [
+    "The Giant",
+    "Underground"
+   ],
+   "sb": {
+    "ep": "tr",
+    "align": "left",
+    "valign": "bottom"
+   }
+  },
+  "H3_2": {
+   "ja": "第拾話 終焉",
+   "ep": "Episode 10",
+   "title": "The End",
+   "sb": {
+    "ep": "tl",
+    "align": "right",
+    "valign": "bottom"
+   }
+  },
+  "K1_4": {
+   "ja": "第四話 脈動",
+   "ep": "Episode 4",
+   "title": "Pulse",
+   "sb": {
+    "ep": "bl",
+    "align": "right",
+    "valign": "top"
+   }
+  },
+  "K2_1": {
+   "ja": "第伍話 紅い目",
+   "ep": "Episode 5",
+   "title": [
+    "Red",
+    "Eyes"
+   ],
+   "sb": {
+    "ep": "tr",
+    "align": "left",
+    "valign": "bottom"
+   }
+  },
+  "K2_2": {
+   "ja": "第六話 心の壁 A.T.フィールド",
+   "ep": "Episode 6",
+   "title": "Wall of the Heart",
+   "sub": "AT Field",
+   "sb": {
+    "ep": "tl",
+    "box": [
+     20,
+     104,
+     620,
+     340
+    ],
+    "align": "left",
+    "valign": "bottom",
+    "sub_box": [
+     20,
+     350,
+     620,
+     430
+    ],
+    "sub_align": "right"
+   }
+  },
+  "K2_3": {
+   "ja": "第七話 腐った林檎",
+   "ep": "Episode 7",
+   "title": [
+    "The Rotten",
+    "Apple"
+   ],
+   "sb": {
+    "ep": "tr",
+    "align": "left",
+    "valign": "bottom"
+   }
+  },
+  "K2_4": {
+   "ja": "第八話 ふたつの陰謀",
+   "ep": "Episode 8",
+   "title": [
+    "Two",
+    "Conspiracies"
+   ],
+   "sb": {
+    "ep": "bl",
+    "align": "right",
+    "valign": "top"
+   }
+  },
+  "K3_1": {
+   "ja": "第九話 パターン、青",
+   "ep": "Episode 9",
+   "title": [
+    "Pattern,",
+    "Blue"
+   ],
+   "sb": {
+    "ep": "tl",
+    "align": "right",
+    "valign": "bottom"
+   }
+  },
+  "K3_2": {
+   "ja": "第参章弐節 紅き槍――脈動",
+   "ep": "Chapter 3, Section 2",
+   "title": [
+    "The Crimson Lance—",
+    "Pulse"
+   ],
+   "narrow": true,
+   "sb": {
+    "ep": "none",
+    "box": [
+     20,
+     100,
+     620,
+     430
+    ],
+    "align": "right",
+    "valign": "middle"
+   }
+  },
+  "K3_3": {
+   "ja": "第拾話 利用されしもの",
+   "ep": "Episode 10",
+   "title": [
+    "Those Who",
+    "Were Used"
+   ],
+   "sb": {
+    "ep": "br",
+    "align": "left",
+    "valign": "top"
+   }
+  },
+  "K3_4": {
+   "ja": "第拾壱話 フィフスチルドレン",
+   "ep": "Episode 11",
+   "title": [
+    "The Fifth",
+    "Child"
+   ],
+   "sb": {
+    "ep": "tr",
+    "align": "left",
+    "valign": "bottom"
+   }
+  },
+  "K4_1": {
+   "ja": "第拾弐話 早められた「時」",
+   "ep": "Episode 12",
+   "title": [
+    "The Hastened",
+    "“Hour”"
+   ],
+   "sb": {
+    "ep": "bl",
+    "align": "right",
+    "valign": "top"
+   }
+  },
+  "K4_2A": {
+   "ja": "第拾参話 ヒトの覚醒",
+   "ep": "Episode 13",
+   "title": [
+    "The Awakening",
+    "of Man"
+   ],
+   "sb": {
+    "ep": "tl",
+    "align": "right",
+    "valign": "bottom"
+   }
+  },
+  "K4_2B": {
+   "ja": "第拾参話 見えない未来",
+   "ep": "Episode 13",
+   "title": [
+    "The Unseen",
+    "Future"
+   ],
+   "sb": {
+    "ep": "bl",
+    "align": "left",
+    "valign": "top"
+   }
+  },
+  "K4_2C": {
+   "ja": "第四章弐節 母のぬくもり",
+   "ep": "Chapter 4, Section 2",
+   "title": [
+    "A Mother’s",
+    "Warmth"
+   ],
+   "narrow": true,
+   "sb": {
+    "ep": "none",
+    "box": [
+     20,
+     20,
+     620,
+     360
+    ],
+    "align": "left",
+    "valign": "top"
+   }
+  },
+  "K4_2D": {
+   "ja": "第四章弐節 終焉の刻",
+   "ep": "Chapter 4, Section 2",
+   "title": [
+    "The Hour",
+    "of the End"
+   ],
+   "narrow": true,
+   "sb": {
+    "ep": "none",
+    "box": [
+     20,
+     20,
+     620,
+     430
+    ],
+    "align": "left",
+    "valign": "middle",
+    "aligns": [
+     "left",
+     "right"
+    ]
+   }
+  }
+ },
+ "captions": {
+  "TP0000": {
+   "ja": "碇シンジ 初号機に取り込まれ 30日が経過――",
+   "text": [
+    "Shinji Ikari has",
+    "been absorbed into",
+    "Unit-01: thirty days",
+    "have passed—"
+   ],
+   "style": "tp_place",
+   "box": [
+    40,
+    30,
+    606,
+    352
+   ],
+   "align": "left",
+   "valign": "top",
+   "size": 80
+  },
+  "TP0001": {
+   "ja": "31日目",
+   "text": "Day 31"
+  },
+  "TP0002": {
+   "ja": "32時間後",
+   "text": "32 Hours Later"
+  },
+  "TP0003": {
+   "ja": "翌日",
+   "text": "The Next Day"
+  },
+  "TP0004": {
+   "ja": "翌日",
+   "text": "The Next Day"
+  },
+  "TP0005": {
+   "ja": "2日後",
+   "text": "Two Days Later"
+  },
+  "TP0006": {
+   "ja": "3日後",
+   "text": "Three Days Later"
+  },
+  "TP006": {
+   "ja": "3日後",
+   "text": "Three Days Later"
+  },
+  "TP0007": {
+   "ja": "7日後",
+   "text": "Seven Days Later"
+  },
+  "TP0008": {
+   "ja": "1週間後",
+   "text": "One Week Later"
+  },
+  "TP0009": {
+   "ja": "10日後",
+   "text": "Ten Days Later"
+  },
+  "TP0010": {
+   "ja": "30日後",
+   "text": "Thirty Days Later"
+  },
+  "TP0011": {
+   "ja": "1時間後",
+   "text": "One Hour Later"
+  },
+  "TP0012": {
+   "ja": "3時間後",
+   "text": "Three Hours Later"
+  },
+  "TP0013": {
+   "ja": "6時間後",
+   "text": "Six Hours Later"
+  },
+  "TP0014": {
+   "ja": "12時間後",
+   "text": "Twelve Hours Later"
+  },
+  "TP0015": {
+   "ja": "同時刻",
+   "text": "At the Same Time"
+  },
+  "TP0016": {
+   "ja": "夕刻",
+   "text": "Evening"
+  },
+  "TP0017": {
+   "ja": "ターミナルドグマ",
+   "text": "Terminal Dogma",
+   "style": "tp_place"
+  },
+  "TP0018": {
+   "ja": "第2発令所",
+   "text": "Second Command Center",
+   "style": "tp_place"
+  },
+  "TP0019": {
+   "ja": "第7ケイジ",
+   "text": "Cage 7",
+   "style": "tp_place"
+  },
+  "TP0101": {
+   "ja": "西暦2015年",
+   "text": "A.D. 2015",
+   "style": "tp_white"
+  },
+  "TP0102": {
+   "ja": "第一次直上会戦",
+   "text": [
+    "The First Battle",
+    "Directly Above"
+   ],
+   "style": "tp_white"
+  },
+  "TP0103": {
+   "ja": "第3使徒殲滅後",
+   "text": [
+    "After the Third Angel’s",
+    "Annihilation"
+   ],
+   "style": "tp_white"
+  },
+  "TP0104": {
+   "ja": "第3新東京市市街",
+   "text": "Downtown Tokyo-3",
+   "style": "tp_white"
+  },
+  "TP0201": {
+   "ja": "数ヶ月後",
+   "text": "A Few Months Later",
+   "style": "tp_white"
+  },
+  "TP0202": {
+   "ja": "ネルフ本部 総司令執務室",
+   "text": [
+    "NERV Headquarters",
+    "Commander’s Office"
+   ],
+   "style": "tp_white"
+  },
+  "TP0301": {
+   "ja": "――同時刻",
+   "text": "—At the Same Time",
+   "style": "tp_white"
+  },
+  "TP0302": {
+   "ja": "アメリカ ネバダ州",
+   "text": "Nevada, USA",
+   "style": "tp_white"
+  },
+  "TP0303": {
+   "ja": "ネルフ アメリカ第2支部",
+   "text": [
+    "NERV",
+    "American Second Branch"
+   ],
+   "style": "tp_white"
+  },
+  "TP_PR01": {
+   "ja": "「こっちに人がいるぞ！」",
+   "text": "“There’s someone over here!”",
+   "style": "tp_line",
+   "box": [
+    40,
+    46,
+    606,
+    90
+   ]
+  },
+  "TP_PR02": {
+   "ja": "「酷い怪我だな… 死んでるんじゃないか？」",
+   "text": [
+    "“Those are bad injuries...",
+    "Isn’t he dead?”"
+   ],
+   "style": "tp_line",
+   "box": [
+    158,
+    326,
+    606,
+    404
+   ]
+  },
+  "TP_PR03": {
+   "ja": "「こんな死に方じゃ、浮かばれないな…」",
+   "text": "“Dying like this... he’ll never rest in peace...”",
+   "style": "tp_line",
+   "box": [
+    40,
+    46,
+    606,
+    90
+   ]
+  },
+  "TP_PR04": {
+   "ja": "「ちょっと待て、まだ息があるぞ！ 至急搬送の用意だ！」",
+   "text": [
+    "“Wait, he’s still breathing!",
+    "Get him ready for transport, now!”"
+   ],
+   "style": "tp_line",
+   "box": [
+    74,
+    326,
+    606,
+    404
+   ]
+  },
+  "TP_PR05": {
+   "ja": "「急いでくれ！」",
+   "text": "“Hurry!”",
+   "style": "tp_line",
+   "box": [
+    40,
+    192,
+    600,
+    254
+   ],
+   "align": "center",
+   "valign": "middle",
+   "font": "timesbd.ttf",
+   "size": 42
+  }
+ },
+ "pictures": {
+  "TITLE_BG": {
+   "ja": "(none: credit added)",
+   "en": "Translation by shadwolf-labs",
+   "ops": [
+    {
+     "op": "text",
+     "style": "credit",
+     "box": [
+      400,
+      362,
+      608,
+      392
+     ],
+     "baseline": 383,
+     "text": "Translation by shadwolf-labs"
+    }
+   ]
+  },
+  "MODE01": {
+   "ja": "チュートリアル / ゲーム本編 / シナリオチャート / イベントCG / 戻る",
+   "en": "Tutorial / Main Game / Scenario Chart / Event CG / Back",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      14,
+      4,
+      196,
+      43
+     ],
+     "style": "menu_big",
+     "text": "Tutorial",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      14,
+      76,
+      196,
+      115
+     ],
+     "style": "menu_big",
+     "text": "Tutorial",
+     "erase": {
+      "op": "clear"
+     },
+     "glow": {
+      "radius": 2.5,
+      "color": [
+       2,
+       155,
+       128
+      ],
+      "alpha": 120,
+      "strength": 1.6
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      14,
+      148,
+      196,
+      187
+     ],
+     "style": "menu_big",
+     "text": "Main Game",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      14,
+      4,
+      196,
+      43
+     ],
+     "style": "menu_big",
+     "text": "Main Game",
+     "erase": {
+      "op": "clear"
+     },
+     "glow": {
+      "radius": 2.5,
+      "color": [
+       2,
+       155,
+       128
+      ],
+      "alpha": 120,
+      "strength": 1.6
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      19,
+      73,
+      74,
+      104
+     ],
+     "style": "menu_big",
+     "size": 26,
+     "text": "Back",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      19,
+      119,
+      74,
+      151
+     ],
+     "style": "menu_big",
+     "size": 26,
+     "text": "Back",
+     "erase": {
+      "op": "clear"
+     },
+     "glow": {
+      "radius": 2.5,
+      "color": [
+       2,
+       155,
+       128
+      ],
+      "alpha": 120,
+      "strength": 1.6
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 2,
+     "box": [
+      14,
+      4,
+      196,
+      43
+     ],
+     "style": "menu_big",
+     "text": "Scenario Chart",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 2,
+     "box": [
+      14,
+      76,
+      196,
+      115
+     ],
+     "style": "menu_big",
+     "text": "Scenario Chart",
+     "erase": {
+      "op": "clear"
+     },
+     "glow": {
+      "radius": 2.5,
+      "color": [
+       2,
+       155,
+       128
+      ],
+      "alpha": 120,
+      "strength": 1.6
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 2,
+     "box": [
+      14,
+      148,
+      196,
+      187
+     ],
+     "style": "menu_big",
+     "text": "Event CG",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 3,
+     "box": [
+      14,
+      4,
+      196,
+      43
+     ],
+     "style": "menu_big",
+     "text": "Event CG",
+     "erase": {
+      "op": "clear"
+     },
+     "glow": {
+      "radius": 2.5,
+      "color": [
+       2,
+       155,
+       128
+      ],
+      "alpha": 120,
+      "strength": 1.6
+     }
+    }
+   ]
+  },
+  "RS01": {
+   "ja": "続行 / 保存",
+   "en": "Continue / Save",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      16,
+      2,
+      112,
+      47
+     ],
+     "style": "rs_big",
+     "text": "Continue",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      16,
+      74,
+      112,
+      119
+     ],
+     "style": "rs_big",
+     "text": "Save",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      144,
+      2,
+      240,
+      47
+     ],
+     "style": "rs_big",
+     "text": "Continue",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      144,
+      74,
+      240,
+      119
+     ],
+     "style": "rs_big",
+     "text": "Save",
+     "erase": {
+      "op": "clear"
+     }
+    }
+   ]
+  },
+  "OPT01": {
+   "ja": "効果音 音量 / 音声 音量 / 音楽 音量 / 文字 速度 / 無音 最小 通常 最大 / 低速 高速 / 戻る",
+   "en": "Sound Effects / Voice Volume / Music Volume / Text Speed / Mute Min Normal Max / Slow Fast / Back",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      1,
+      1,
+      167,
+      39
+     ],
+     "style": "opt_label",
+     "text": "Sound Effects",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      1,
+      41,
+      167,
+      79
+     ],
+     "style": "opt_label",
+     "text": "Voice Volume",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      1,
+      81,
+      167,
+      119
+     ],
+     "style": "opt_label",
+     "text": "Music Volume",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      1,
+      121,
+      167,
+      159
+     ],
+     "style": "opt_label",
+     "text": "Text Speed",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 2,
+     "box": [
+      1,
+      1,
+      167,
+      39
+     ],
+     "style": "opt_label",
+     "text": "Sound Effects",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 2,
+     "box": [
+      1,
+      41,
+      167,
+      79
+     ],
+     "style": "opt_label",
+     "text": "Voice Volume",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 2,
+     "box": [
+      1,
+      81,
+      167,
+      119
+     ],
+     "style": "opt_label",
+     "text": "Music Volume",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 2,
+     "box": [
+      1,
+      121,
+      167,
+      159
+     ],
+     "style": "opt_label",
+     "text": "Text Speed",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      1,
+      1,
+      55,
+      29
+     ],
+     "style": "opt_value",
+     "text": "Mute",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      57,
+      1,
+      111,
+      29
+     ],
+     "style": "opt_value",
+     "text": "Min",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      113,
+      1,
+      167,
+      29
+     ],
+     "style": "opt_value",
+     "text": "Normal",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      169,
+      1,
+      223,
+      29
+     ],
+     "style": "opt_value",
+     "text": "Max",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      1,
+      49,
+      55,
+      77
+     ],
+     "style": "opt_value",
+     "text": "Mute",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      57,
+      49,
+      111,
+      77
+     ],
+     "style": "opt_value",
+     "text": "Min",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      113,
+      49,
+      167,
+      77
+     ],
+     "style": "opt_value",
+     "text": "Normal",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      169,
+      49,
+      223,
+      77
+     ],
+     "style": "opt_value",
+     "text": "Max",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      1,
+      97,
+      55,
+      125
+     ],
+     "style": "opt_value",
+     "text": "Mute",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      57,
+      97,
+      111,
+      125
+     ],
+     "style": "opt_value",
+     "text": "Min",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      113,
+      97,
+      167,
+      125
+     ],
+     "style": "opt_value",
+     "text": "Normal",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      169,
+      97,
+      223,
+      125
+     ],
+     "style": "opt_value",
+     "text": "Max",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      1,
+      145,
+      55,
+      173
+     ],
+     "style": "opt_value",
+     "text": "Mute",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      57,
+      145,
+      111,
+      173
+     ],
+     "style": "opt_value",
+     "text": "Min",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      113,
+      145,
+      167,
+      173
+     ],
+     "style": "opt_value",
+     "text": "Normal",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      169,
+      145,
+      223,
+      173
+     ],
+     "style": "opt_value",
+     "text": "Max",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 3,
+     "box": [
+      1,
+      1,
+      55,
+      29
+     ],
+     "style": "opt_value",
+     "text": "Slow",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 3,
+     "box": [
+      57,
+      1,
+      111,
+      29
+     ],
+     "style": "opt_value",
+     "text": "Fast",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 3,
+     "box": [
+      113,
+      1,
+      167,
+      29
+     ],
+     "style": "opt_value",
+     "text": "Back",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 3,
+     "box": [
+      1,
+      49,
+      55,
+      77
+     ],
+     "style": "opt_value",
+     "text": "Slow",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 3,
+     "box": [
+      57,
+      49,
+      111,
+      77
+     ],
+     "style": "opt_value",
+     "text": "Fast",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 3,
+     "box": [
+      1,
+      97,
+      55,
+      125
+     ],
+     "style": "opt_value",
+     "text": "Slow",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 3,
+     "box": [
+      57,
+      97,
+      111,
+      125
+     ],
+     "style": "opt_value",
+     "text": "Fast",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 3,
+     "box": [
+      1,
+      145,
+      55,
+      173
+     ],
+     "style": "opt_value",
+     "text": "Slow",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 3,
+     "box": [
+      57,
+      145,
+      111,
+      173
+     ],
+     "style": "opt_value",
+     "text": "Fast",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 3,
+     "box": [
+      113,
+      145,
+      167,
+      173
+     ],
+     "style": "opt_value",
+     "text": "Back",
+     "erase": {
+      "op": "clear"
+     }
+    }
+   ]
+  },
+  "CS_MENU": {
+   "ja": "タイトルへ戻る / オプション / セーブ / ロード",
+   "en": "Return to Title / Options / Save / Load",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      3,
+      76,
+      122,
+      103
+     ],
+     "style": "csmenu",
+     "text": "Return to Title",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      3,
+      107,
+      122,
+      134
+     ],
+     "style": "csmenu",
+     "text": "Options",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      1,
+      139,
+      63,
+      166
+     ],
+     "style": "csmenu",
+     "text": "Save",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      66,
+      139,
+      127,
+      166
+     ],
+     "style": "csmenu",
+     "text": "Load",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      131,
+      76,
+      250,
+      103
+     ],
+     "style": "csmenu",
+     "text": "Return to Title",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      131,
+      107,
+      250,
+      134
+     ],
+     "style": "csmenu",
+     "text": "Options",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      129,
+      139,
+      191,
+      166
+     ],
+     "style": "csmenu",
+     "text": "Save",
+     "erase": {
+      "op": "clear"
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      194,
+      139,
+      255,
+      166
+     ],
+     "style": "csmenu",
+     "text": "Load",
+     "erase": {
+      "op": "clear"
+     }
+    }
+   ]
+  },
+  "ALT_INC": {
+   "ja": "インカム着信",
+   "en": "Incoming Call",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      40,
+      28,
+      184,
+      50
+     ],
+     "text_box": [
+      30,
+      28,
+      194,
+      50
+     ],
+     "style": "alert",
+     "text": "Incoming Call",
+     "erase": {
+      "op": "inpaint",
+      "thr": 20,
+      "ring": 1,
+      "bgsize": 9
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      40,
+      92,
+      184,
+      114
+     ],
+     "text_box": [
+      30,
+      92,
+      194,
+      114
+     ],
+     "style": "alert",
+     "text": "Incoming Call",
+     "erase": {
+      "op": "inpaint",
+      "thr": 20,
+      "ring": 1,
+      "bgsize": 9
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      40,
+      156,
+      184,
+      178
+     ],
+     "text_box": [
+      30,
+      156,
+      194,
+      178
+     ],
+     "style": "alert",
+     "text": "Incoming Call",
+     "erase": {
+      "op": "inpaint",
+      "thr": 20,
+      "ring": 1,
+      "bgsize": 9
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      40,
+      220,
+      184,
+      242
+     ],
+     "text_box": [
+      30,
+      220,
+      194,
+      242
+     ],
+     "style": "alert",
+     "text": "Incoming Call",
+     "erase": {
+      "op": "inpaint",
+      "thr": 20,
+      "ring": 1,
+      "bgsize": 9
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      40,
+      28,
+      184,
+      50
+     ],
+     "text_box": [
+      30,
+      28,
+      194,
+      50
+     ],
+     "style": "alert",
+     "text": "Incoming Call",
+     "erase": {
+      "op": "inpaint",
+      "thr": 20,
+      "ring": 1,
+      "bgsize": 9
+     }
+    }
+   ]
+  },
+  "ALT_MAIL": {
+   "ja": "メール着信",
+   "en": "Incoming Mail",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      40,
+      28,
+      184,
+      50
+     ],
+     "text_box": [
+      30,
+      28,
+      194,
+      50
+     ],
+     "style": "alert",
+     "text": "Incoming Mail",
+     "erase": {
+      "op": "inpaint",
+      "thr": 20,
+      "ring": 1,
+      "bgsize": 9
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      40,
+      92,
+      184,
+      114
+     ],
+     "text_box": [
+      30,
+      92,
+      194,
+      114
+     ],
+     "style": "alert",
+     "text": "Incoming Mail",
+     "erase": {
+      "op": "inpaint",
+      "thr": 20,
+      "ring": 1,
+      "bgsize": 9
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      40,
+      156,
+      184,
+      178
+     ],
+     "text_box": [
+      30,
+      156,
+      194,
+      178
+     ],
+     "style": "alert",
+     "text": "Incoming Mail",
+     "erase": {
+      "op": "inpaint",
+      "thr": 20,
+      "ring": 1,
+      "bgsize": 9
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      40,
+      220,
+      184,
+      242
+     ],
+     "text_box": [
+      30,
+      220,
+      194,
+      242
+     ],
+     "style": "alert",
+     "text": "Incoming Mail",
+     "erase": {
+      "op": "inpaint",
+      "thr": 20,
+      "ring": 1,
+      "bgsize": 9
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 1,
+     "box": [
+      40,
+      28,
+      184,
+      50
+     ],
+     "text_box": [
+      30,
+      28,
+      194,
+      50
+     ],
+     "style": "alert",
+     "text": "Incoming Mail",
+     "erase": {
+      "op": "inpaint",
+      "thr": 20,
+      "ring": 1,
+      "bgsize": 9
+     }
+    }
+   ]
+  },
+  "CS_MSG": {
+   "ja": "R1 シナリオマップ / L1 相関図",
+   "en": "R1 Scenario Map / L1 Relations",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      32,
+      111,
+      150,
+      135
+     ],
+     "style": "hint",
+     "text": "Scenario Map",
+     "erase": {
+      "op": "fill",
+      "color": [
+       0,
+       0,
+       0,
+       128
+      ]
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      32,
+      151,
+      150,
+      175
+     ],
+     "style": "hint",
+     "text": "Scenario Map",
+     "erase": {
+      "op": "fill",
+      "color": [
+       0,
+       0,
+       0,
+       128
+      ]
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      32,
+      193,
+      98,
+      213
+     ],
+     "style": "hint",
+     "text": "Relations",
+     "erase": {
+      "op": "fill",
+      "color": [
+       0,
+       0,
+       0,
+       128
+      ]
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      136,
+      193,
+      202,
+      213
+     ],
+     "style": "hint",
+     "text": "Relations",
+     "erase": {
+      "op": "fill",
+      "color": [
+       0,
+       0,
+       0,
+       128
+      ]
+     }
+    }
+   ]
+  },
+  "CT_MSG": {
+   "ja": "L1 相関図 / メイン R1",
+   "en": "L1 Relations / Main R1",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      30,
+      149,
+      93,
+      173
+     ],
+     "style": "hint",
+     "text": "Relations",
+     "erase": {
+      "op": "fill",
+      "color": [
+       0,
+       0,
+       0,
+       255
+      ]
+     },
+     "color": [
+      77,
+      125,
+      136
+     ]
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      6,
+      189,
+      68,
+      213
+     ],
+     "style": "hint",
+     "text": "Main",
+     "align": "right",
+     "erase": {
+      "op": "fill",
+      "color": [
+       0,
+       0,
+       0,
+       255
+      ]
+     },
+     "color": [
+      77,
+      125,
+      136
+     ]
+    }
+   ]
+  },
+  "CS_CARD": {
+   "ja": "あと　枚",
+   "en": "Left (number)",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      23,
+      5,
+      59,
+      30
+     ],
+     "style": "gauge",
+     "text": "Left",
+     "size": 20,
+     "align": "right",
+     "erase": {
+      "op": "rowcopy",
+      "row": 4
+     }
+    },
+    {
+     "op": "rowcopy",
+     "pic": 0,
+     "box": [
+      81,
+      5,
+      106,
+      30
+     ],
+     "row": 4
+    }
+   ]
+  },
+  "CS_GAUGE": {
+   "ja": "達成率 / 残り　ターン / 第　章　節",
+   "en": "Progress / (number) Turns / Ch. (n) Sec. (n)",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      77,
+      11,
+      141,
+      34
+     ],
+     "text_box": [
+      79,
+      11,
+      170,
+      34
+     ],
+     "style": "gauge",
+     "text": "Progress",
+     "size": 20,
+     "erase": {
+      "op": "fit",
+      "pad": 3,
+      "only_alpha": 204,
+      "deg": 2
+     }
+    },
+    {
+     "op": "fit",
+     "pad": 3,
+     "only_alpha": 204,
+     "deg": 2,
+     "pic": 0,
+     "box": [
+      114,
+      62,
+      158,
+      87
+     ]
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      185,
+      60,
+      243,
+      87
+     ],
+     "text_box": [
+      186,
+      60,
+      241,
+      85
+     ],
+     "style": "gauge",
+     "text": "Turns",
+     "size": 22,
+     "erase": {
+      "op": "fit",
+      "pad": 3,
+      "only_alpha": 204,
+      "deg": 2
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      13,
+      127,
+      37,
+      155
+     ],
+     "text_box": [
+      14,
+      126,
+      46,
+      156
+     ],
+     "style": "gauge",
+     "text": "Ch.",
+     "size": 18,
+     "erase": {
+      "op": "fit",
+      "pad": 3,
+      "only_alpha": 204,
+      "deg": 2
+     }
+    },
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      69,
+      145,
+      93,
+      170
+     ],
+     "text_box": [
+      66,
+      143,
+      96,
+      172
+     ],
+     "style": "gauge",
+     "text": "Sec.",
+     "size": 16,
+     "align": "center",
+     "erase": {
+      "op": "fit",
+      "pad": 3,
+      "only_alpha": 204,
+      "deg": 2
+     }
+    },
+    {
+     "op": "fit",
+     "pad": 3,
+     "only_alpha": 204,
+     "deg": 2,
+     "pic": 0,
+     "box": [
+      114,
+      147,
+      135,
+      168
+     ]
+    }
+   ]
+  },
+  "CS_00": {
+   "ja": "移動先を選択して下さい",
+   "en": "Select a destination",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "relabel",
+     "pic": 0,
+     "box": [
+      11,
+      219,
+      227,
+      246
+     ],
+     "font": "arialbd.ttf",
+     "size": 19,
+     "align": "center",
+     "valign": "middle",
+     "gradient": {
+      "dir": "x",
+      "stops": [
+       [
+        0,
+        [
+         54,
+         136,
+         167
+        ]
+       ],
+       [
+        1,
+        [
+         51,
+         156,
+         155
+        ]
+       ]
+      ]
+     },
+     "stroke": 1,
+     "stroke_color": [
+      10,
+      106,
+      12
+     ],
+     "text": "Select a destination",
+     "erase": {
+      "op": "clear"
+     }
+    }
+   ]
+  },
+  "MAP02": {
+   "ja": "工事中",
+   "en": "Under Construction",
+   "ops": [
+    {
+     "op": "clear",
+     "box": [
+      80,
+      94,
+      306,
+      173
+     ]
+    },
+    {
+     "op": "text",
+     "style": "map_uc",
+     "box": [
+      60,
+      90,
+      330,
+      176
+     ],
+     "text": [
+      "Under",
+      "Construction"
+     ]
+    }
+   ]
+  },
+  "MAP09": {
+   "ja": "工事中",
+   "en": "Under Construction",
+   "ops": [
+    {
+     "op": "clear",
+     "box": [
+      71,
+      89,
+      297,
+      168
+     ]
+    },
+    {
+     "op": "text",
+     "style": "map_uc",
+     "box": [
+      50,
+      85,
+      320,
+      171
+     ],
+     "text": [
+      "Under",
+      "Construction"
+     ]
+    }
+   ]
+  },
+  "MAP10": {
+   "ja": "工事中",
+   "en": "Under Construction",
+   "ops": [
+    {
+     "op": "clear",
+     "box": [
+      71,
+      89,
+      297,
+      168
+     ]
+    },
+    {
+     "op": "text",
+     "style": "map_uc",
+     "box": [
+      50,
+      85,
+      320,
+      171
+     ],
+     "text": [
+      "Under",
+      "Construction"
+     ]
+    }
+   ]
+  },
+  "END": {
+   "ja": "終劇",
+   "en": "The End",
+   "ops": [
+    {
+     "op": "fill",
+     "box": [
+      0,
+      0,
+      640,
+      448
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "sb_title",
+     "box": [
+      180,
+      250,
+      600,
+      404
+     ],
+     "align": "right",
+     "valign": "bottom",
+     "text": [
+      "The End"
+     ]
+    }
+   ]
+  },
+  "S_END": {
+   "ja": "節 終了",
+   "en": "Section Complete",
+   "ops": [
+    {
+     "op": "fill",
+     "box": [
+      0,
+      0,
+      640,
+      448
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "sb_title",
+     "box": [
+      180,
+      214,
+      600,
+      406
+     ],
+     "align": "right",
+     "valign": "bottom",
+     "size": 110,
+     "text": [
+      "Section",
+      "Complete"
+     ]
+    }
+   ]
+  },
+  "CS_PANEL": {
+   "ja": "ターン",
+   "en": "Turns",
+   "ops": [
+    {
+     "op": "fill",
+     "box": [
+      526,
+      55,
+      594,
+      82
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      204
+     ]
+    },
+    {
+     "op": "text",
+     "box": [
+      527,
+      56,
+      596,
+      81
+     ],
+     "font": "arialbi.ttf",
+     "size": 21,
+     "align": "left",
+     "valign": "middle",
+     "gradient": {
+      "dir": "x",
+      "stops": [
+       [
+        0,
+        [
+         40,
+         170,
+         110
+        ]
+       ],
+       [
+        1,
+        [
+         110,
+         190,
+         150
+        ]
+       ]
+      ]
+     },
+     "text": "Turns"
+    }
+   ]
+  },
+  "SAVE00": {
+   "ja": "これは仮画面です / セーブはできません",
+   "en": "This is a temporary screen. / Saving is not available.",
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      74,
+      348,
+      280,
+      400
+     ],
+     "colors": [
+      [
+       126,
+       168,
+       185
+      ],
+      [
+       93,
+       123,
+       136
+      ],
+      [
+       59,
+       78,
+       86
+      ],
+      [
+       33,
+       45,
+       49
+      ]
+     ],
+     "tol": 24,
+     "ring": 2
+    },
+    {
+     "op": "text",
+     "box": [
+      77,
+      350,
+      400,
+      398
+     ],
+     "font": "arialbd.ttf",
+     "size": 16,
+     "align": "left",
+     "valign": "middle",
+     "lead": 1.25,
+     "color": [
+      126,
+      168,
+      185
+     ],
+     "stroke": 1,
+     "stroke_color": [
+      33,
+      45,
+      49
+     ],
+     "text": [
+      "This is a temporary screen.",
+      "Saving is not available."
+     ]
+    }
+   ]
+  },
+  "CS_INFO": {
+   "ja": "年齢：48 / 生年月日：4月29日 / 特務機関ネルフ総司令官 / 階級：司令 / 碇 ゲンドウ",
+   "en": "Age: 48 / Born: April 29 / Supreme Commander of NERV / Rank: Commander / Gendo Ikari",
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      128,
+      22,
+      384,
+      123
+     ],
+     "colors": [
+      [
+       185,
+       118,
+       91
+      ],
+      [
+       136,
+       86,
+       67
+      ],
+      [
+       86,
+       55,
+       43
+      ],
+      [
+       49,
+       31,
+       25
+      ],
+      [
+       160,
+       100,
+       80
+      ],
+      [
+       110,
+       70,
+       55
+      ]
+     ],
+     "tol": 22,
+     "ring": 2,
+     "fill": "fit"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      33,
+      146,
+      178,
+      184
+     ],
+     "colors": [
+      [
+       185,
+       0,
+       0
+      ],
+      [
+       140,
+       0,
+       0
+      ],
+      [
+       90,
+       0,
+       0
+      ],
+      [
+       50,
+       0,
+       0
+      ]
+     ],
+     "tol": 30,
+     "ring": 1
+    },
+    {
+     "op": "text",
+     "box": [
+      133,
+      26,
+      377,
+      120
+     ],
+     "font": "arialbd.ttf",
+     "size": 19,
+     "align": "left",
+     "valign": "top",
+     "lead": 1.28,
+     "color": [
+      185,
+      118,
+      91
+     ],
+     "stroke": 1,
+     "stroke_color": [
+      0,
+      0,
+      0
+     ],
+     "condense": 0.8,
+     "text": [
+      "Age: 48",
+      "Born: April 29",
+      "Supreme Commander of NERV",
+      "Rank: Commander"
+     ]
+    },
+    {
+     "op": "text",
+     "box": [
+      36,
+      147,
+      240,
+      182
+     ],
+     "font": "timesbi.ttf",
+     "size": 34,
+     "align": "left",
+     "valign": "middle",
+     "color": [
+      185,
+      0,
+      0
+     ],
+     "text": "Gendo Ikari"
+    }
+   ]
+  },
+  "EXPLA": {
+   "ja": "操作説明 / 決定、文章送り / キャンセル、戻る / 文章スキップ / 選択",
+   "en": "Controls / Confirm, Advance Text / Cancel, Back / Skip Text / Select",
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      150,
+      114,
+      410,
+      140
+     ],
+     "colors": [
+      [
+       184,
+       119,
+       136
+      ],
+      [
+       153,
+       92,
+       104
+      ],
+      [
+       130,
+       70,
+       75
+      ],
+      [
+       170,
+       105,
+       120
+      ]
+     ],
+     "tol": 28,
+     "ring": 1
+    },
+    {
+     "op": "text",
+     "style": "expla",
+     "box": [
+      146,
+      114,
+      412,
+      140
+     ],
+     "text": "Confirm, Advance Text"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      150,
+      155,
+      410,
+      182
+     ],
+     "colors": [
+      [
+       184,
+       119,
+       136
+      ],
+      [
+       153,
+       92,
+       104
+      ],
+      [
+       130,
+       70,
+       75
+      ],
+      [
+       170,
+       105,
+       120
+      ]
+     ],
+     "tol": 28,
+     "ring": 1
+    },
+    {
+     "op": "text",
+     "style": "expla",
+     "box": [
+      146,
+      155,
+      412,
+      182
+     ],
+     "text": "Cancel, Back"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      150,
+      198,
+      410,
+      225
+     ],
+     "colors": [
+      [
+       184,
+       119,
+       136
+      ],
+      [
+       153,
+       92,
+       104
+      ],
+      [
+       130,
+       70,
+       75
+      ],
+      [
+       170,
+       105,
+       120
+      ]
+     ],
+     "tol": 28,
+     "ring": 1
+    },
+    {
+     "op": "text",
+     "style": "expla",
+     "box": [
+      146,
+      198,
+      412,
+      225
+     ],
+     "text": "Skip Text"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      150,
+      257,
+      410,
+      286
+     ],
+     "colors": [
+      [
+       184,
+       119,
+       136
+      ],
+      [
+       153,
+       92,
+       104
+      ],
+      [
+       130,
+       70,
+       75
+      ],
+      [
+       170,
+       105,
+       120
+      ]
+     ],
+     "tol": 28,
+     "ring": 1
+    },
+    {
+     "op": "text",
+     "style": "expla",
+     "box": [
+      146,
+      257,
+      412,
+      286
+     ],
+     "text": "Select"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      188,
+      45,
+      290,
+      76
+     ],
+     "colors": [
+      [
+       185,
+       157,
+       136
+      ],
+      [
+       160,
+       126,
+       108
+      ],
+      [
+       135,
+       95,
+       80
+      ],
+      [
+       178,
+       149,
+       129
+      ],
+      [
+       116,
+       72,
+       58
+      ]
+     ],
+     "tol": 14,
+     "ring": 1
+    },
+    {
+     "op": "text",
+     "style": "expla",
+     "box": [
+      186,
+      45,
+      292,
+      76
+     ],
+     "color": [
+      185,
+      157,
+      136
+     ],
+     "size": 20,
+     "text": "Controls"
+    }
+   ]
+  },
+  "TU01A": {
+   "ja": "操作説明",
+   "en": "Controls",
+   "ops": [
+    {
+     "op": "fill",
+     "box": [
+      28,
+      17,
+      270,
+      77
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      152
+     ]
+    },
+    {
+     "op": "text",
+     "box": [
+      30,
+      18,
+      270,
+      77
+     ],
+     "font": "timesbd.ttf",
+     "size": 60,
+     "align": "center",
+     "valign": "middle",
+     "color": [
+      0,
+      255,
+      162
+     ],
+     "text": "Controls"
+    }
+   ]
+  },
+  "CR00": {
+   "ja": "パイロット / オペレーター / 民間人 / 総司令 / 副司令 / 特殊監査員 / 技術開発主任 / 作戦一課長 / 諜報部員 / 技術開発員 ; 苦手 / 無関心 / 嫌悪 / 期待 / 好意",
+   "en": "Pilot / Operator / Civilian / Commander / Sub-Commander / Special Inspector / Tech Dev. Chief / Operations Chief / Intel Agent / Tech Dev. Staff ; Awkward / Indifferent / Dislike / Hopeful / Friendly",
+   "ops": [
+    {
+     "op": "fill",
+     "box": [
+      12,
+      31,
+      91,
+      46
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      13,
+      31,
+      89,
+      46
+     ],
+     "align": "left",
+     "text": "Pilot"
+    },
+    {
+     "op": "fill",
+     "box": [
+      82,
+      72,
+      160,
+      87
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      83,
+      72,
+      159,
+      87
+     ],
+     "align": "right",
+     "text": "Pilot"
+    },
+    {
+     "op": "fill",
+     "box": [
+      12,
+      113,
+      91,
+      128
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      13,
+      113,
+      89,
+      128
+     ],
+     "align": "left",
+     "text": "Pilot"
+    },
+    {
+     "op": "fill",
+     "box": [
+      82,
+      154,
+      160,
+      169
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      83,
+      154,
+      159,
+      169
+     ],
+     "align": "right",
+     "text": "Pilot"
+    },
+    {
+     "op": "fill",
+     "box": [
+      12,
+      195,
+      108,
+      210
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      13,
+      195,
+      106,
+      210
+     ],
+     "align": "left",
+     "text": "Operator"
+    },
+    {
+     "op": "fill",
+     "box": [
+      64,
+      236,
+      160,
+      251
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      65,
+      236,
+      159,
+      251
+     ],
+     "align": "right",
+     "text": "Operator"
+    },
+    {
+     "op": "fill",
+     "box": [
+      12,
+      277,
+      108,
+      292
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      13,
+      277,
+      106,
+      292
+     ],
+     "align": "left",
+     "text": "Operator"
+    },
+    {
+     "op": "fill",
+     "box": [
+      82,
+      318,
+      160,
+      333
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      83,
+      318,
+      159,
+      333
+     ],
+     "align": "right",
+     "text": "Pilot"
+    },
+    {
+     "op": "fill",
+     "box": [
+      20,
+      359,
+      70,
+      374
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      13,
+      359,
+      89,
+      374
+     ],
+     "align": "left",
+     "text": "Civilian"
+    },
+    {
+     "op": "fill",
+     "box": [
+      104,
+      400,
+      160,
+      415
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      104,
+      400,
+      159,
+      415
+     ],
+     "align": "right",
+     "text": "Civilian"
+    },
+    {
+     "op": "fill",
+     "box": [
+      568,
+      31,
+      618,
+      46
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      560,
+      31,
+      626,
+      46
+     ],
+     "align": "right",
+     "text": "Commander"
+    },
+    {
+     "op": "fill",
+     "box": [
+      489,
+      72,
+      538,
+      87
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      481,
+      72,
+      575,
+      87
+     ],
+     "align": "left",
+     "text": "Sub-Commander"
+    },
+    {
+     "op": "fill",
+     "box": [
+      546,
+      113,
+      628,
+      128
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      548,
+      113,
+      626,
+      128
+     ],
+     "align": "right",
+     "text": "Special Inspector"
+    },
+    {
+     "op": "fill",
+     "box": [
+      479,
+      154,
+      599,
+      169
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      481,
+      154,
+      590,
+      169
+     ],
+     "align": "left",
+     "text": "Tech Dev. Chief"
+    },
+    {
+     "op": "fill",
+     "box": [
+      547,
+      195,
+      628,
+      210
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      546,
+      195,
+      626,
+      210
+     ],
+     "align": "right",
+     "text": "Operations Chief"
+    },
+    {
+     "op": "fill",
+     "box": [
+      479,
+      236,
+      546,
+      251
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      481,
+      236,
+      560,
+      251
+     ],
+     "align": "left",
+     "text": "Intel Agent"
+    },
+    {
+     "op": "fill",
+     "box": [
+      561,
+      277,
+      626,
+      292
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      546,
+      277,
+      626,
+      292
+     ],
+     "align": "right",
+     "text": "Intel Agent"
+    },
+    {
+     "op": "fill",
+     "box": [
+      479,
+      318,
+      560,
+      333
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      481,
+      318,
+      566,
+      333
+     ],
+     "align": "left",
+     "text": "Tech Dev. Staff"
+    },
+    {
+     "op": "fill",
+     "box": [
+      546,
+      359,
+      628,
+      374
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      546,
+      359,
+      626,
+      374
+     ],
+     "align": "right",
+     "text": "Tech Dev. Staff"
+    },
+    {
+     "op": "fill",
+     "box": [
+      277,
+      418,
+      361,
+      438
+     ],
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_role",
+     "box": [
+      262,
+      418,
+      376,
+      438
+     ],
+     "text": "Tech Dev. Staff"
+    },
+    {
+     "op": "fill",
+     "box": [
+      175,
+      31,
+      243,
+      47
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      175,
+      31,
+      243,
+      47
+     ],
+     "text": "Awkward"
+    },
+    {
+     "op": "fill",
+     "box": [
+      175,
+      72,
+      243,
+      88
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      175,
+      72,
+      243,
+      88
+     ],
+     "text": "Indifferent"
+    },
+    {
+     "op": "fill",
+     "box": [
+      175,
+      113,
+      243,
+      129
+     ],
+     "color": [
+      185,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      175,
+      113,
+      243,
+      129
+     ],
+     "text": "Dislike"
+    },
+    {
+     "op": "fill",
+     "box": [
+      175,
+      195,
+      243,
+      211
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      175,
+      195,
+      243,
+      211
+     ],
+     "text": "Indifferent"
+    },
+    {
+     "op": "fill",
+     "box": [
+      175,
+      236,
+      243,
+      252
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      175,
+      236,
+      243,
+      252
+     ],
+     "text": "Indifferent"
+    },
+    {
+     "op": "fill",
+     "box": [
+      175,
+      277,
+      243,
+      293
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      175,
+      277,
+      243,
+      293
+     ],
+     "text": "Indifferent"
+    },
+    {
+     "op": "fill",
+     "box": [
+      175,
+      318,
+      243,
+      334
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      175,
+      318,
+      243,
+      334
+     ],
+     "text": "Awkward"
+    },
+    {
+     "op": "fill",
+     "box": [
+      175,
+      359,
+      243,
+      375
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      175,
+      359,
+      243,
+      375
+     ],
+     "text": "Indifferent"
+    },
+    {
+     "op": "fill",
+     "box": [
+      175,
+      400,
+      243,
+      416
+     ],
+     "color": [
+      74,
+      185,
+      74,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      175,
+      400,
+      243,
+      416
+     ],
+     "text": "Friendly"
+    },
+    {
+     "op": "fill",
+     "box": [
+      397,
+      31,
+      465,
+      47
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      397,
+      31,
+      465,
+      47
+     ],
+     "text": "Hopeful"
+    },
+    {
+     "op": "fill",
+     "box": [
+      397,
+      72,
+      465,
+      88
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      397,
+      72,
+      465,
+      88
+     ],
+     "text": "Hopeful"
+    },
+    {
+     "op": "fill",
+     "box": [
+      397,
+      113,
+      465,
+      129
+     ],
+     "color": [
+      74,
+      185,
+      74,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      397,
+      113,
+      465,
+      129
+     ],
+     "text": "Friendly"
+    },
+    {
+     "op": "fill",
+     "box": [
+      397,
+      154,
+      465,
+      170
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      397,
+      154,
+      465,
+      170
+     ],
+     "text": "Hopeful"
+    },
+    {
+     "op": "fill",
+     "box": [
+      397,
+      195,
+      465,
+      211
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      397,
+      195,
+      465,
+      211
+     ],
+     "text": "Awkward"
+    },
+    {
+     "op": "fill",
+     "box": [
+      397,
+      236,
+      465,
+      252
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      397,
+      236,
+      465,
+      252
+     ],
+     "text": "Indifferent"
+    },
+    {
+     "op": "fill",
+     "box": [
+      397,
+      277,
+      465,
+      293
+     ],
+     "color": [
+      185,
+      111,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      397,
+      277,
+      465,
+      293
+     ],
+     "text": "Indifferent"
+    },
+    {
+     "op": "fill",
+     "box": [
+      397,
+      318,
+      465,
+      334
+     ],
+     "color": [
+      185,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      397,
+      318,
+      465,
+      334
+     ],
+     "text": "Dislike"
+    },
+    {
+     "op": "fill",
+     "box": [
+      397,
+      359,
+      465,
+      375
+     ],
+     "color": [
+      185,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      397,
+      359,
+      465,
+      375
+     ],
+     "text": "Dislike"
+    },
+    {
+     "op": "fill",
+     "box": [
+      286,
+      319,
+      354,
+      335
+     ],
+     "color": [
+      185,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      286,
+      319,
+      354,
+      335
+     ],
+     "text": "Dislike"
+    },
+    {
+     "op": "fill",
+     "box": [
+      397,
+      401,
+      451,
+      416
+     ],
+     "color": [
+      185,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "op": "text",
+     "style": "cr_rel",
+     "box": [
+      397,
+      401,
+      452,
+      416
+     ],
+     "text": "Dislike"
+    }
+   ]
+  },
+  "EV004": {
+   "ja": "碇シンジ / EVAニ乗ルナ / コレハ警告ダ",
+   "en": "SHINJI IKARI / DON'T PILOT THE EVA / THIS IS A WARNING",
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      116,
+      55,
+      514,
+      325
+     ],
+     "mask": "dark",
+     "thr": 125,
+     "open": 1,
+     "ring": 3,
+     "keep": [
+      [
+       100,
+       268,
+       143,
+       330
+      ]
+     ]
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      332,
+      74,
+      362,
+      100
+     ],
+     "mask": "dark",
+     "thr": 125,
+     "ring": 2
+    },
+    {
+     "op": "text",
+     "box": [
+      200,
+      58,
+      372,
+      100
+     ],
+     "font": "timesbd.ttf",
+     "size": 36,
+     "align": "center",
+     "valign": "middle",
+     "color": [
+      18,
+      18,
+      18
+     ],
+     "text": "SHINJI IKARI",
+     "condense": 0.72,
+     "min_size": 24
+    },
+    {
+     "op": "text",
+     "box": [
+      160,
+      145,
+      335,
+      212
+     ],
+     "font": "timesbd.ttf",
+     "size": 56,
+     "align": "center",
+     "valign": "middle",
+     "color": [
+      18,
+      18,
+      18
+     ],
+     "condense": 0.72,
+     "text": "DON’T PILOT",
+     "min_size": 24
+    },
+    {
+     "op": "text",
+     "box": [
+      345,
+      172,
+      490,
+      234
+     ],
+     "font": "timesbd.ttf",
+     "size": 58,
+     "align": "center",
+     "valign": "middle",
+     "color": [
+      18,
+      18,
+      18
+     ],
+     "text": "THE EVA",
+     "condense": 0.72,
+     "min_size": 24
+    },
+    {
+     "op": "text",
+     "box": [
+      140,
+      218,
+      290,
+      295
+     ],
+     "font": "timesbd.ttf",
+     "size": 62,
+     "align": "center",
+     "valign": "middle",
+     "color": [
+      18,
+      18,
+      18
+     ],
+     "text": "THIS IS",
+     "condense": 0.72,
+     "min_size": 24
+    },
+    {
+     "op": "text",
+     "box": [
+      300,
+      248,
+      485,
+      318
+     ],
+     "font": "timesbd.ttf",
+     "size": 56,
+     "align": "center",
+     "valign": "middle",
+     "color": [
+      18,
+      18,
+      18
+     ],
+     "condense": 0.72,
+     "text": "A WARNING",
+     "min_size": 24
+    }
+   ]
+  },
+  "SEV004": {
+   "ja": "(thumbnail of EV004)",
+   "en": "(thumbnail of EV004)",
+   "ops": [
+    {
+     "op": "thumb",
+     "src": "EV004",
+     "box": [
+      1,
+      5,
+      111,
+      83
+     ]
+    }
+   ]
+  },
+  "EV005": {
+   "ja": "綾波レイへ / EVAニ乗ルナ / コレハ警告ダ",
+   "en": "TO REI AYANAMI / DON'T PILOT THE EVA / THIS IS A WARNING",
+   "ops": [
+    {
+     "op": "unpaint",
+     "box": [
+      90,
+      36,
+      640,
+      444
+     ],
+     "mask": "redrel",
+     "thr": 6,
+     "bgsize": 61,
+     "ring": 3,
+     "abs_thr": 22,
+     "open": 1,
+     "edge_fix": 0.12
+    },
+    {
+     "font": "Inkfree.ttf",
+     "align": "left",
+     "valign": "middle",
+     "tint": [
+      1.0,
+      0.27,
+      0.22
+     ],
+     "stroke": 0,
+     "condense": 0.9,
+     "min_size": 30,
+     "op": "text",
+     "box": [
+      115,
+      70,
+      520,
+      170
+     ],
+     "size": 100,
+     "text": "TO REI AYANAMI:",
+     "embolden": 1,
+     "alpha": 235
+    },
+    {
+     "font": "Inkfree.ttf",
+     "align": "left",
+     "valign": "middle",
+     "tint": [
+      1.0,
+      0.27,
+      0.22
+     ],
+     "stroke": 0,
+     "condense": 0.9,
+     "min_size": 30,
+     "op": "text",
+     "box": [
+      100,
+      168,
+      580,
+      268
+     ],
+     "size": 100,
+     "text": "DON’T PILOT THE EVA",
+     "embolden": 1,
+     "alpha": 235
+    },
+    {
+     "font": "Inkfree.ttf",
+     "align": "left",
+     "valign": "middle",
+     "tint": [
+      1.0,
+      0.27,
+      0.22
+     ],
+     "stroke": 0,
+     "condense": 0.9,
+     "min_size": 30,
+     "op": "text",
+     "box": [
+      140,
+      262,
+      630,
+      420
+     ],
+     "size": 124,
+     "text": "THIS IS A WARNING",
+     "embolden": 1,
+     "alpha": 235
+    }
+   ]
+  },
+  "SEV005": {
+   "ja": "(thumbnail of EV005)",
+   "en": "(thumbnail of EV005)",
+   "ops": [
+    {
+     "op": "thumb",
+     "src": "EV005",
+     "box": [
+      1,
+      5,
+      111,
+      83
+     ]
+    }
+   ]
+  },
+  "INS_P009": {
+   "ja": "作戦計画書 / EP2式サルベージ作業手順要綱 / （含、LP3式補完手順）",
+   "en": "OPERATION PLAN / Outline of EP2-Type Salvage Procedure / (Incl. LP3-Type Supplementary Procedure) / TOP SECRET (stamp redrawn)",
+   "ops": [
+    {
+     "angle": 16.3,
+     "center": [
+      308,
+      186
+     ],
+     "op": "inpaint",
+     "box": [
+      60,
+      40,
+      560,
+      330
+     ],
+     "rbox": [
+      95,
+      90,
+      516,
+      182
+     ],
+     "mask": "dark",
+     "thr": 130,
+     "ring": 3,
+     "fill": "fit",
+     "max_sat": 45
+    },
+    {
+     "angle": 16.3,
+     "center": [
+      308,
+      186
+     ],
+     "op": "inpaint",
+     "box": [
+      60,
+      100,
+      580,
+      380
+     ],
+     "rbox": [
+      108,
+      211,
+      512,
+      283
+     ],
+     "mask": "dark",
+     "thr": 130,
+     "ring": 3,
+     "fill": "fit",
+     "max_sat": 45
+    },
+    {
+     "angle": 42,
+     "center": [
+      480,
+      222
+     ],
+     "op": "inpaint",
+     "box": [
+      400,
+      150,
+      560,
+      290
+     ],
+     "rbox": [
+      410,
+      202,
+      552,
+      239
+     ],
+     "mask": "red",
+     "thr": 18,
+     "ring": 2,
+     "fill": "fit"
+    },
+    {
+     "angle": 16.3,
+     "center": [
+      308,
+      186
+     ],
+     "op": "rtext",
+     "box": [
+      100,
+      92,
+      512,
+      179
+     ],
+     "font": "timesbd.ttf",
+     "size": 100,
+     "align": "center",
+     "valign": "bottom",
+     "color": [
+      12,
+      12,
+      12
+     ],
+     "condense": 0.7,
+     "min_size": 50,
+     "text": "OPERATION PLAN"
+    },
+    {
+     "angle": 16.3,
+     "center": [
+      308,
+      186
+     ],
+     "op": "rtext",
+     "box": [
+      112,
+      214,
+      478,
+      280
+     ],
+     "font": "timesbd.ttf",
+     "size": 29,
+     "align": "left",
+     "valign": "top",
+     "lead": 1.12,
+     "color": [
+      16,
+      16,
+      16
+     ],
+     "indents": [
+      0,
+      30
+     ],
+     "condense": 0.8,
+     "min_size": 18,
+     "text": [
+      "Outline of EP2-Type Salvage Procedure",
+      "(Incl. LP3-Type Supplementary Procedure)"
+     ]
+    },
+    {
+     "angle": 42,
+     "center": [
+      480,
+      222
+     ],
+     "op": "rtext",
+     "box": [
+      416,
+      205,
+      547,
+      235
+     ],
+     "font": "bahnschrift.ttf",
+     "size": 37,
+     "align": "center",
+     "valign": "middle",
+     "color": [
+      150,
+      22,
+      54
+     ],
+     "condense": 0.6,
+     "min_size": 20,
+     "text": "TOP SECRET",
+     "alpha": 235
+    }
+   ]
+  },
+  "RSLT00": {
+   "ja": "相関図 / シナリオマップ",
+   "en": "Relations / Scenario Map",
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      405,
+      98,
+      467,
+      122
+     ],
+     "colors": [
+      [
+       25,
+       98,
+       155
+      ],
+      [
+       18,
+       59,
+       94
+      ],
+      [
+       22,
+       78,
+       124
+      ],
+      [
+       20,
+       70,
+       110
+      ]
+     ],
+     "tol": 18,
+     "ring": 1
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      502,
+      98,
+      614,
+      122
+     ],
+     "colors": [
+      [
+       25,
+       98,
+       155
+      ],
+      [
+       18,
+       59,
+       94
+      ],
+      [
+       22,
+       78,
+       124
+      ],
+      [
+       20,
+       70,
+       110
+      ]
+     ],
+     "tol": 18,
+     "ring": 1
+    },
+    {
+     "op": "text",
+     "box": [
+      407,
+      99,
+      466,
+      121
+     ],
+     "font": "arialbd.ttf",
+     "size": 19,
+     "align": "left",
+     "valign": "middle",
+     "color": [
+      25,
+      98,
+      155
+     ],
+     "condense": 0.75,
+     "min_size": 13,
+     "text": "Relations"
+    },
+    {
+     "op": "text",
+     "box": [
+      504,
+      99,
+      613,
+      121
+     ],
+     "font": "arialbd.ttf",
+     "size": 19,
+     "align": "left",
+     "valign": "middle",
+     "color": [
+      25,
+      98,
+      155
+     ],
+     "condense": 0.8,
+     "min_size": 13,
+     "text": "Scenario Map"
+    }
+   ]
+  },
+  "EV056": {
+   "ja": "2006 友人と",
+   "en": "2006 with a friend",
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      222,
+      332,
+      298,
+      366
+     ],
+     "mask": "dark",
+     "thr": 135,
+     "ring": 1,
+     "fill": "fit"
+    },
+    {
+     "angle": -7,
+     "center": [
+      260,
+      346
+     ],
+     "op": "rtext",
+     "box": [
+      226,
+      328,
+      352,
+      362
+     ],
+     "font": "Inkfree.ttf",
+     "size": 26,
+     "align": "left",
+     "valign": "middle",
+     "color": [
+      70,
+      42,
+      28
+     ],
+     "embolden": 0,
+     "condense": 0.95,
+     "min_size": 18,
+     "text": "with a friend",
+     "stroke": 1,
+     "stroke_color": [
+      70,
+      42,
+      28
+     ],
+     "stroke_alpha": 110
+    }
+   ]
+  },
+  "SEV056": {
+   "ja": "(thumbnail of EV056)",
+   "en": "(thumbnail of EV056)",
+   "ops": [
+    {
+     "op": "thumb",
+     "src": "EV056",
+     "box": [
+      1,
+      5,
+      111,
+      83
+     ]
+    }
+   ]
+  },
+  "FC09": {
+   "ja": "(name plate GENDOH)",
+   "en": "GENDO",
+   "ops": [
+    {
+     "op": "labelcut",
+     "area": [
+      80,
+      80,
+      160,
+      160
+     ],
+     "fill": [
+      [
+       121,
+       0,
+       151
+      ],
+      [
+       219,
+       169,
+       255
+      ]
+     ],
+     "cut": 52,
+     "band": 10.5,
+     "edge": -2.5,
+     "frame_x1": 147
+    }
+   ]
+  },
+  "TFC09": {
+   "ja": "(name plate GENDOH; the face is picture 0's top left)",
+   "en": "GENDO",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "labelcut",
+     "area": [
+      80,
+      80,
+      160,
+      160
+     ],
+     "fill": [
+      [
+       121,
+       0,
+       151
+      ],
+      [
+       219,
+       169,
+       255
+      ]
+     ],
+     "cut": 52,
+     "band": 10.5,
+     "edge": -2.5,
+     "frame_x1": 147,
+     "pic": 0
+    }
+   ]
+  },
+  "TU03": {
+   "ja": "map screenshot: 第７ケイジ / 第３新東京市 路上 / 第３新東京市 住宅地 / 第３ケイジ",
+   "en": "Cage 7 / Tokyo-3 Street / Tokyo-3 Residential Area / Cage 3",
+   "ops": [
+    {
+     "op": "relabel",
+     "style": "tu_map",
+     "box": [
+      318,
+      93,
+      392,
+      109
+     ],
+     "text": "Cage 7"
+    },
+    {
+     "op": "relabel",
+     "style": "tu_map",
+     "box": [
+      272,
+      126,
+      396,
+      142
+     ],
+     "text": "Tokyo-3 Street"
+    },
+    {
+     "op": "relabel",
+     "style": "tu_map",
+     "box": [
+      268,
+      159,
+      392,
+      175
+     ],
+     "text": "Tokyo-3 Residential Area"
+    },
+    {
+     "op": "relabel",
+     "style": "tu_map",
+     "box": [
+      322,
+      193,
+      382,
+      207
+     ],
+     "text": "Cage 3"
+    }
+   ]
+  },
+  "TU14": {
+   "ja": "same + system menu セーブ / ロード / オプション / タイトルへ戻る",
+   "en": "... + Save / Load / Options / Return to Title",
+   "ops": [
+    {
+     "op": "dimref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      210
+     ]
+    },
+    {
+     "op": "relabel",
+     "style": "tu_menu",
+     "box": [
+      243,
+      214,
+      282,
+      228
+     ],
+     "text": "Save"
+    },
+    {
+     "op": "relabel",
+     "style": "tu_menu",
+     "box": [
+      255,
+      232,
+      292,
+      246
+     ],
+     "text": "Load"
+    },
+    {
+     "op": "relabel",
+     "style": "tu_menu",
+     "box": [
+      242,
+      249,
+      308,
+      263
+     ],
+     "text": "Options",
+     "erase": {
+      "op": "hlerp",
+      "box": [
+       243,
+       250,
+       305,
+       263
+      ]
+     }
+    },
+    {
+     "op": "relabel",
+     "style": "tu_menu",
+     "box": [
+      246,
+      266,
+      316,
+      280
+     ],
+     "text": "Return to Title"
+    }
+   ]
+  },
+  "FC18": {
+   "ja": "(name plate TOHJI)",
+   "en": "TOJI",
+   "ops": [
+    {
+     "op": "labelcut",
+     "area": [
+      80,
+      80,
+      160,
+      160
+     ],
+     "fill": [
+      [
+       121,
+       0,
+       151
+      ],
+      [
+       219,
+       169,
+       255
+      ]
+     ],
+     "shift_from": 19.5,
+     "shift": [
+      8,
+      -8
+     ],
+     "band": 10.5,
+     "edge": -2.5,
+     "frame_x1": 147
+    }
+   ]
+  },
+  "TFC18": {
+   "ja": "(name plate TOHJI; the face is picture 0's top left)",
+   "en": "TOJI",
+   "kind": "tiles",
+   "ops": [
+    {
+     "op": "labelcut",
+     "area": [
+      80,
+      80,
+      160,
+      160
+     ],
+     "fill": [
+      [
+       121,
+       0,
+       151
+      ],
+      [
+       219,
+       169,
+       255
+      ]
+     ],
+     "shift_from": 19.5,
+     "shift": [
+      8,
+      -8
+     ],
+     "band": 10.5,
+     "edge": -2.5,
+     "frame_x1": 147,
+     "pic": 0
+    }
+   ]
+  }
+ },
+ "tutorial": {
+  "TU04": {
+   "ja_header": "行動選択",
+   "header": "Choosing Actions",
+   "ja": "方向キーの上下で選択 / ○ボタンで決定",
+   "callout": {
+    "lines": [
+     "Up/Down: choose",
+     "Button: confirm"
+    ],
+    "indents": [
+     0,
+     30
+    ],
+    "keep": [
+     [
+      22,
+      124,
+      50,
+      152
+     ]
+    ]
+   },
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.0,
+     "offset": [
+      0,
+      0
+     ],
+     "tol": 14
+    }
+   ]
+  },
+  "TU05": {
+   "ja_header": "カウンター",
+   "header": "Counter",
+   "ja": "残り行動数が少なくなると / 青→黄→赤に変化していきます",
+   "callout": {
+    "lines": [
+     "As your remaining actions run low,",
+     "it turns blue → yellow → red"
+    ]
+   },
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.0,
+     "offset": [
+      0,
+      0
+     ],
+     "tol": 14
+    }
+   ]
+  },
+  "TU06": {
+   "ja_header": "ストーリーマップ",
+   "header": "Story Map",
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.0,
+     "offset": [
+      0,
+      0
+     ],
+     "tol": 14
+    }
+   ]
+  },
+  "TU07": {
+   "ja_header": "ストーリーマップ",
+   "header": "Story Map",
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.546,
+     "offset": [
+      -13.4,
+      -59.8
+     ],
+     "force": true,
+     "clip": [
+      0,
+      0,
+      438,
+      448
+     ]
+    }
+   ]
+  },
+  "TU08": {
+   "ja_header": "ストーリーマップ",
+   "header": "Story Map",
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.546,
+     "offset": [
+      -13.4,
+      -59.8
+     ],
+     "force": true,
+     "clip": [
+      0,
+      0,
+      438,
+      448
+     ]
+    }
+   ]
+  },
+  "TU09": {
+   "ja_header": "ストーリーマップ",
+   "header": "Story Map",
+   "ja": "ストーリーの進むライン",
+   "callout": {
+    "lines": [
+     "The path the story takes"
+    ]
+   },
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.546,
+     "offset": [
+      -13.4,
+      -59.8
+     ],
+     "force": true,
+     "clip": [
+      0,
+      0,
+      438,
+      94
+     ]
+    },
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.546,
+     "offset": [
+      -13.4,
+      -59.8
+     ],
+     "force": true,
+     "clip": [
+      0,
+      132,
+      438,
+      448
+     ]
+    }
+   ]
+  },
+  "TU10": {
+   "ja_header": "ストーリーマップ",
+   "header": "Story Map",
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.546,
+     "offset": [
+      -13.4,
+      -59.8
+     ],
+     "force": true,
+     "clip": [
+      0,
+      0,
+      438,
+      448
+     ]
+    }
+   ]
+  },
+  "TU11": {
+   "ja_header": "ストーリーマップ",
+   "header": "Story Map",
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.546,
+     "offset": [
+      -13.4,
+      -59.8
+     ],
+     "force": true,
+     "clip": [
+      0,
+      0,
+      438,
+      448
+     ]
+    }
+   ]
+  },
+  "TU12": {
+   "ja_header": "ストーリーマップ",
+   "header": "Story Map",
+   "ja": "進展できない時",
+   "callout": {
+    "lines": [
+     "When you can’t go on"
+    ]
+   },
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.546,
+     "offset": [
+      -13.4,
+      -59.8
+     ],
+     "force": true,
+     "clip": [
+      0,
+      0,
+      438,
+      448
+     ]
+    }
+   ]
+  },
+  "TU13": {
+   "ja_header": "パラメーターゲージ",
+   "header": "Parameter Gauge",
+   "ja": "キャラクターとの関係により / 結末が変わります",
+   "callout": {
+    "lines": [
+     "Your relationships with the",
+     "characters change the ending"
+    ]
+   },
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.0,
+     "offset": [
+      0,
+      0
+     ],
+     "tol": 14
+    }
+   ]
+  },
+  "TU13_2": {
+   "ja_header": "パラメーターゲージ",
+   "header": "Parameter Gauge",
+   "ja": "キャラクターとの信頼度が高まると / ゲージが増えていきます",
+   "callout": {
+    "lines": [
+     "As a character’s trust in you grows,",
+     "the gauge fills up"
+    ]
+   },
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.0,
+     "offset": [
+      0,
+      0
+     ],
+     "tol": 14
+    }
+   ]
+  },
+  "TU13_3": {
+   "ja_header": "パラメーターゲージ",
+   "header": "Parameter Gauge",
+   "ja": "各キャラクターに出会うことで / 信頼度を増やせます",
+   "callout": {
+    "lines": [
+     "Meeting each character",
+     "raises their trust in you"
+    ]
+   },
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.0,
+     "offset": [
+      0,
+      0
+     ],
+     "tol": 14
+    }
+   ]
+  },
+  "TU15": {
+   "ja_header": "セーブロード",
+   "header": "Save/Load",
+   "ja": "START ボタンで / メニューが出ます",
+   "callout": {
+    "lines": [
+     "Press START to",
+     "open the menu"
+    ]
+   },
+   "pre_ops": [
+    {
+     "op": "warpref",
+     "ref": "TU03",
+     "box": [
+      262,
+      88,
+      400,
+      212
+     ],
+     "scale": 1.0,
+     "offset": [
+      0,
+      0
+     ],
+     "tol": 14
+    },
+    {
+     "op": "warpref",
+     "ref": "TU14",
+     "box": [
+      236,
+      210,
+      320,
+      284
+     ],
+     "scale": 1.0,
+     "offset": [
+      0,
+      0
+     ],
+     "tol": 14
+    }
+   ]
+  }
+ }
+}

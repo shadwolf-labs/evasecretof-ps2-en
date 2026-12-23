@@ -1,0 +1,12 @@
+id	label	face	voice	japanese
+C0062	SELECT_CHAPTER3			ヒトミ1-2 Chapter 02～
+C0063	SELECT_CHAPTER3			ヒトミ1-3 Chapter 03～
+C0064	SELECT_CHAPTER3			ヒトミ1-4 Chapter 04～
+C0065	SELECT_CHAPTER3			ヒトミ2-1 Chapter 05～
+C0066	SELECT_CHAPTER3			ヒトミ2-2 Chapter 06～
+C0067	SELECT_CHAPTER3			ヒトミ2-3 Chapter 07～
+C0068	SELECT_CHAPTER3			ヒトミ2-4 Chapter 08～
+C0069	SELECT_CHAPTER3			ヒトミ3-1 Chapter 09～
+C0070	SELECT_CHAPTER3			ヒトミ3-2 Chapter 10～
+M09465	game_loop_30			セーブデータのバージョンが\n異なるため、ロードできません。
+C0071	BeginSaveLoad			\n終了
