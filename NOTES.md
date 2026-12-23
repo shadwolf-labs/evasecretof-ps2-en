@@ -39,6 +39,10 @@ First survey 2026-12-20 (from the Claude app, scripts in tools/survey/). Claude 
   string (u32 length + bytes) for 01 02 0F; others none. 07 jump, 08 jump-if-false, 09 jump-if-true, 0A call
   (targets = label offsets), 05 call built-in u32 (FUN_00174780), 01 message (FUN_00162ea0), 20 line number,
   21 statement number, 06 statement start, 0x80-0xF0 arithmetic/compare.
+- **13 = push a code address** (22 times, all on labels): the place START skips to, set by built-in 4358 right
+  after it (e.g. 13 PROLOGUE_EXIT, 05 4358 at the prologue's start). It must be remapped like a jump
+  (g2.ADDRS). v1.0 did not: START in the prologue jumped into the middle of other code and the game crashed
+  in memcpy (0x12899c reading past 0x2000000; frozen on the TP0102 card, no sound). Fixed in v1.1.
 - Built-ins seen with text: 5664 play voice (pushed string = clip number, e.g. '4583'), 5377 show face
   ('gd\face\FC21.SPD' + 4 ints), 5378 face off, 4357 wait for a button and close the box (between boxes),
   4106 print a keyword inside a message (pushed ASCII: MAGI, A.T., L.C.L., ID, NATO ...): a message box can

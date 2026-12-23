@@ -33,6 +33,9 @@ U32 = {0x03, 0x05, 0x07, 0x08, 0x09, 0x0A, 0x0B, 0x13, 0x14, 0x20, 0x21, 0x22,
 STR = {0x01, 0x02, 0x0F}
 U32X2 = {0x0C}
 JUMPS = {0x07, 0x08, 0x09, 0x0A}
+# 13 pushes a code address: the place START skips to (built-in 4358 after it), e.g. PROLOGUE_EXIT. It must be
+# remapped like a jump, or START jumps into the middle of other code and the game crashes (found 2026-12-22).
+ADDRS = JUMPS | {0x13}
 
 
 def unscramble(b):
@@ -118,7 +121,7 @@ class G2:
         out = bytearray()
         p = 0
         for off, op, arg in ins:
-            if op in JUMPS and arg != 0xFFFFFFFF:
+            if op in ADDRS and arg != 0xFFFFFFFF:
                 struct.pack_into("<I", code, p + 1, remap(arg))
             p += 1 + (4 if op in U32 else 8 if op in U32X2 else 4 + len(arg) if op in STR else 0)
         head = bytearray(b"G2CD0460") + bytes([self.flag]) + struct.pack("<II", self.a, len(self.labels))
@@ -147,7 +150,7 @@ def main(argv):
               f"{len(g.ins):,} instructions")
         print("ops:", " ".join(f"{op:02X}:{n}" for op, n in sorted(c.items())))
         starts = {o for o, _, _ in g.ins}
-        bad = [(o, op, a) for o, op, a in g.ins if op in JUMPS and a != 0xFFFFFFFF and a not in starts]
+        bad = [(o, op, a) for o, op, a in g.ins if op in ADDRS and a != 0xFFFFFFFF and a not in starts]
         print("jumps not on an instruction:", len(bad), bad[:5])
         print("labels not on an instruction:", sum(1 for _, o in g.labels if o not in starts))
         print("table entries not on an instruction:", sum(1 for o in g.table if o not in starts))

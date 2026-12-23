@@ -7,7 +7,7 @@ directly to Commander Ikari. Inside NERV and around Tokyo-3, you investigate sab
 lies behind the loss of the Second Branch. Along the way you question Misato, Ritsuko, Kaji, the bridge crew
 and the Children, and meet new faces such as Hitomi Kaga, a NERV scientist.
 
-**Current version: 1.0** (22 December 2026). Download it from [Releases](../../releases/latest).
+**Current version: 1.1** (22 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
 
@@ -52,7 +52,7 @@ that too.
 
 | Your copy (Redump) | Patch |
 |---|---|
-| `Secret of Evangelion (Japan).iso` | `Secret.of.Evangelion.English.v1.0.xdelta` |
+| `Secret of Evangelion (Japan).iso` | `Secret.of.Evangelion.English.v1.1.xdelta` |
 
 Apply it to the `.iso` with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or another xdelta
 patcher. The patcher refuses a file that is not the right image.
@@ -90,7 +90,7 @@ Impact). This repository contains no game data.
 1. Put the Redump `.iso` in the project folder under the name given in [`tools/game.py`](tools/game.py).
 2. Copy out the few original files the build reads with `python -X utf8 -I tools/extract.py`.
 3. Run `python -X utf8 tools/build.py`. It builds `test_j.iso`.
-4. Run `python -X utf8 tools/release.py v1.0`. It makes the patch in `work/release/`.
+4. Run `python -X utf8 tools/release.py v1.1`. It makes the patch in `work/release/`.
 
 [`NOTES.md`](NOTES.md) lists this game's formats and addresses. The English script is in
 [`script/en/`](script/en/), the movie text in [`script/movies.json`](script/movies.json) and the picture text in
@@ -105,4 +105,6 @@ This is an unofficial fan project, not affiliated with the rights holders. Pleas
 
 ## Version history
 
+- **1.1** (2026-12-22): fixed a freeze when START was pressed to skip the prologue (and other skippable
+  scenes). Please use this version instead of 1.0.
 - **1.0** (2026-12-22): first release.

@@ -1,5 +1,15 @@
 # Progress
 
+## 2026-12-22 - v1.0 bug found by the user, v1.1 prepared
+- User: pressing START to skip the first movie froze the game (still picture, no sound). Reproduced on the
+  hidden desktop; the original disc skips to "Episode 1"; the English disc with and without the movie-subtitle
+  code crashed, the English script alone too -> cause in SOE.G2: op 13 (skip target address) was not remapped
+  (NOTES.md). Fixed in tools/g2.py (ADDRS); all 22 skip targets now land on the same labels as in the original;
+  START in the prologue now goes to "Episode 1 / Black Return" and chapter 1 (captures/c7), no crash.
+- work/release: Secret.of.Evangelion.English.v1.1.xdelta (checked by applying it); README.md -> 1.1.
+- Waiting for the user's OK to publish v1.1 on GitHub. Temporary copy D:\soe_release_backup.iso (old v1.0
+  disc, made for the bug hunt) could not be deleted by Claude (safety check): the user may delete it.
+
 ## 2026-12-22 - v1.0 RELEASED
 - The user played the test disc, gave the repo address and said "release as v1.0".
 - Release: tools/release.py (+ vcdiff.py, from Oh My Goddess) -> Secret.of.Evangelion.English.v1.0.xdelta
