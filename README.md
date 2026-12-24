@@ -7,6 +7,8 @@ directly to Commander Ikari. Inside NERV and around Tokyo-3, you investigate sab
 lies behind the loss of the Second Branch. Along the way you question Misato, Ritsuko, Kaji, the bridge crew
 and the Children, and meet new faces such as Hitomi Kaga, a NERV scientist.
 
+**Also known as:** Neon Genesis Evangelion: Secret of Evangelion. **Platform:** PlayStation 2 (PS2).
+
 **Current version: 1.2** (22 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
